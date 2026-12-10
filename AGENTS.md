@@ -1,0 +1,3 @@
+# Agent entry
+
+Start from user task and information relationships, not technology. Search docs/catalog.json, inspect actual visuals and interactions, then refer to previous studies in docs/studies-v0.2.html. Separate visual intent, behavior and implementation. Choose the minimum sufficient implementation with explicit runtime-cost and correctness constraints. Preserve prior appearance when editing locally. Do not treat untested examples as validated patterns. Record asset IDs, upstream links, license boundaries and contextual user feedback. Do not publish private preferences or restricted content. Prior full v0.1/v0.2 knowledge source migration is pending.
