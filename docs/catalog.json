@@ -1,7 +1,1611 @@
 {
-  "version": "0.3-research",
+  "version": "0.4-research",
   "date": "2026-12-10",
+  "selection_policy": "当代优先；历史与基础资料单独保留；预览证据与交互体验区分；同项目示例和示意图不伪装成原站精确截图。",
+  "summary": {
+    "total": 92,
+    "added": 63,
+    "localArchived": 32,
+    "upstreamNew": 29,
+    "modern": 61,
+    "oldCount": 29,
+    "withOriginal": 66,
+    "schematic": 26
+  },
   "records": [
+    {
+      "id": "R4-DD-architecture",
+      "category": "diagram",
+      "title": "工程架构",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/architecture.webp",
+      "kind": "reference",
+      "learn": "主路径、重点色与边界",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-architecture"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/architecture.webp",
+      "upstream_blob": "994396192fa80426e7a53353210071a9f4b774da",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-layers",
+      "category": "diagram",
+      "title": "分层架构",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/layers.webp",
+      "kind": "reference",
+      "learn": "用空间层叠、单个重点色表达抽象层级",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-layers"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/layers.webp",
+      "upstream_blob": "765c1b5bff840d5341084b32f49cd8d0191260f4",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-high-level",
+      "category": "diagram",
+      "title": "端到端系统",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/high-level.webp",
+      "kind": "reference",
+      "learn": "全局视图与跨层关系",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-high-level"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/high-level.webp",
+      "upstream_blob": "82db579813d8305e5c0fd0c620cd91078f2826ce",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-architecture-delta",
+      "category": "diagram",
+      "title": "架构演进对比",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/architecture-delta.webp",
+      "kind": "reference",
+      "learn": "前后对照、变更列表、对应关系",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-architecture-delta"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/architecture-delta.webp",
+      "upstream_blob": "9dd097c32e212ac2d981a1f49faa83d1ac2a7ef0",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-sequence",
+      "category": "diagram",
+      "title": "交互时序",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/sequence.webp",
+      "kind": "reference",
+      "learn": "消息时序、参与者",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-sequence"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/sequence.webp",
+      "upstream_blob": "b5240fff28f2cdd0471426dc871d4f534e198d94",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-data-flow",
+      "category": "diagram",
+      "title": "数据处理流",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/data-flow.webp",
+      "kind": "reference",
+      "learn": "职责分组与数据流",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-data-flow"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/data-flow.webp",
+      "upstream_blob": "09599eccda2441ba6800bdb5e8f5530ea2492dc0",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-swimlane",
+      "category": "experience",
+      "title": "跨角色工作流",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/swimlane.webp",
+      "kind": "reference",
+      "learn": "泳道、责任、衔接",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-swimlane"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/swimlane.webp",
+      "upstream_blob": "78cfbb25d7f991510afa94811cc1f411e23345b1",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-deployment",
+      "category": "diagram",
+      "title": "部署拓扑",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/deployment.webp",
+      "kind": "reference",
+      "learn": "空间包含、部署边界",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-deployment"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/deployment.webp",
+      "upstream_blob": "e5a03b918d51eea6afcbd9adcf45f705c3ce67d2",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-heatmap",
+      "category": "chart",
+      "title": "矩阵热图",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/heatmap.webp",
+      "kind": "reference",
+      "learn": "行列关系、色阶",
+      "style": "编辑式数据图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-heatmap"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/heatmap.webp",
+      "upstream_blob": "c4a6cdb831b66f6b1b440a2e45d3ace4f0b7a8d2",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-sankey",
+      "category": "chart",
+      "title": "流量分配",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/sankey.webp",
+      "kind": "reference",
+      "learn": "流带宽度和方向",
+      "style": "编辑式数据图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-sankey"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/sankey.webp",
+      "upstream_blob": "ac970304bc941ceb8c4b9da1111f7ec55e01f349",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-waterfall",
+      "category": "chart",
+      "title": "贡献分解",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/waterfall.webp",
+      "kind": "reference",
+      "learn": "累计贡献、正负变动",
+      "style": "编辑式数据图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-waterfall"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/waterfall.webp",
+      "upstream_blob": "16157402cfa3a0ae15b1168b5b8deb58f7055f0f",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-exploded",
+      "category": "diagram",
+      "title": "爆炸式分层",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/exploded.webp",
+      "kind": "reference",
+      "learn": "用空间而非边框表达层级",
+      "style": "轴测设计",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-exploded"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/exploded.webp",
+      "upstream_blob": "a77dbe766bfe881e83bd6a3c1d91a76abad0ec9f",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-axonometric-plan",
+      "category": "graphic",
+      "title": "轴测空间组织",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/axonometric-plan.webp",
+      "kind": "reference",
+      "learn": "空间层次、平面关系与标签",
+      "style": "轴测设计",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-axonometric-plan"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/axonometric-plan.webp",
+      "upstream_blob": "d0edfa945aef85403bb9f6f9789b8a69808ba7d2",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-sbgn",
+      "category": "science",
+      "title": "生物过程示意",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/sbgn.webp",
+      "kind": "reference",
+      "learn": "实体、过程、空间隔室；仍需验证科学语义",
+      "style": "科研图式",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-sbgn"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/sbgn.webp",
+      "upstream_blob": "6d15b3e21922126cff50a4cf718608bb96decbd6",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-service-blueprint",
+      "category": "experience",
+      "title": "服务蓝图",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/service-blueprint.webp",
+      "kind": "reference",
+      "learn": "共享阶段、前台和后台活动",
+      "style": "编辑式流程图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-service-blueprint"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/service-blueprint.webp",
+      "upstream_blob": "523e55acfb9e19e81f12265d7e5c3d7be60806c7",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-event-modeling",
+      "category": "diagram",
+      "title": "事件建模",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/event-modeling.webp",
+      "kind": "reference",
+      "learn": "命令、事件、读模型的时序",
+      "style": "编辑式技术图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-event-modeling"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/event-modeling.webp",
+      "upstream_blob": "0651ded466162787be82f151950c94564b7098c8",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-gantt",
+      "category": "chart",
+      "title": "项目计划时间线",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/gantt.webp",
+      "kind": "reference",
+      "learn": "任务与阶段对齐",
+      "style": "编辑式数据图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-gantt"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/gantt.webp",
+      "upstream_blob": "bd4315261b6397ccca5cbfe689b6ed047e801ae7",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-DD-scatter",
+      "category": "chart",
+      "title": "散点关系图",
+      "creator": "Diagram Design",
+      "url": "https://cathrynlavery.github.io/diagram-design/",
+      "source_file": "https://github.com/cathrynlavery/diagram-design/blob/main/docs/screenshots/thumbs/scatter.webp",
+      "kind": "reference",
+      "learn": "位置编码和变量关系",
+      "style": "编辑式数据图",
+      "collection": "modern",
+      "era": "2025–2026 项目",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/diagram-design-previews.json",
+        "asset": "R4-DD-scatter"
+      },
+      "source_repo": "cathrynlavery/diagram-design",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/thumbs/scatter.webp",
+      "upstream_blob": "456a9d3e2aa4e05257bb5eafdd7bb65b75b0b840",
+      "license_url": "https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-03-home",
+      "category": "interface",
+      "title": "知识工作区首页",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/03-home.png",
+      "kind": "reference",
+      "learn": "最近文档、快捷入口和模板",
+      "style": "极简工作区",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-03-home"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/03-home.png",
+      "upstream_blob": "eec6e7046ea3b976e3b3fa4c7693a59f2db58e03",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-06-editor",
+      "category": "interface",
+      "title": "块式文档编辑",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/06-editor.png",
+      "kind": "reference",
+      "learn": "集中注意力、块结构、内容格式",
+      "style": "极简工作区",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-06-editor"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/06-editor.png",
+      "upstream_blob": "3d5a254d8b8430322677ca64e1a86dd749d8e3e0",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-11-db-table",
+      "category": "interface",
+      "title": "可编辑数据库",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/11-db-table.png",
+      "kind": "reference",
+      "learn": "属性、视图、行内编辑",
+      "style": "高密度工作台",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-11-db-table"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/11-db-table.png",
+      "upstream_blob": "f5924297aadf81b0528a29d8ee4c12f7d80868a8",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-12-db-board",
+      "category": "experience",
+      "title": "任务看板",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/12-db-board.png",
+      "kind": "reference",
+      "learn": "按状态分组、跨视图组织",
+      "style": "极简工作区",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-12-db-board"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/12-db-board.png",
+      "upstream_blob": "9a92af2ed36b5555a65067d221c9696128c2ada6",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-23-cycles",
+      "category": "chart",
+      "title": "迭代计划与燃尽图",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/23-cycles.png",
+      "kind": "reference",
+      "learn": "状态、时间范围、进度和证据",
+      "style": "高密度工作台",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-23-cycles"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/23-cycles.png",
+      "upstream_blob": "ee830282428785b827e4f952bad60d65a05e3df0",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-noema-29-chat",
+      "category": "experience",
+      "title": "上下文聊天",
+      "creator": "Noema",
+      "url": "https://github.com/Guembri01/noema#screenshots",
+      "source_file": "https://github.com/Guembri01/noema/blob/main/docs/screenshots/29-chat.png",
+      "kind": "reference",
+      "learn": "对话和引用内容的关联",
+      "style": "AI 工作台",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/noema-previews.json",
+        "asset": "R4-noema-29-chat"
+      },
+      "source_repo": "Guembri01/noema",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/29-chat.png",
+      "upstream_blob": "6585e0dc287e2ccb695765de5345586ef3092229",
+      "license_url": "https://github.com/Guembri01/noema/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-gentelella-dashboard-light",
+      "category": "interface",
+      "title": "综合数据控制台 · 浅色",
+      "creator": "Gentelella v4",
+      "url": "https://preview.colorlib.com/theme/gentelella/",
+      "source_file": "https://github.com/colorlibhq/gentelella/blob/master/docs/screenshots/readme/dashboard-light.webp",
+      "kind": "demo",
+      "learn": "核心指标、图表和导航",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/gentelella-previews.json",
+        "asset": "R4-gentelella-dashboard-light"
+      },
+      "source_repo": "colorlibhq/gentelella",
+      "source_ref": "master",
+      "source_path": "docs/screenshots/readme/dashboard-light.webp",
+      "upstream_blob": "d3f7e0eb6edc24a116ff59a438bb31c54ceaaeda",
+      "license_url": "https://github.com/colorlibhq/gentelella/blob/master/LICENSE.txt",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-gentelella-dashboard-dark",
+      "category": "interface",
+      "title": "综合数据控制台 · 深色",
+      "creator": "Gentelella v4",
+      "url": "https://preview.colorlib.com/theme/gentelella/",
+      "source_file": "https://github.com/colorlibhq/gentelella/blob/master/docs/screenshots/readme/dashboard-dark.webp",
+      "kind": "demo",
+      "learn": "深色工作台的层级与图表对比",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/gentelella-previews.json",
+        "asset": "R4-gentelella-dashboard-dark"
+      },
+      "source_repo": "colorlibhq/gentelella",
+      "source_ref": "master",
+      "source_path": "docs/screenshots/readme/dashboard-dark.webp",
+      "upstream_blob": "8feea22e209de5bfc458de1e23d857e92e17444f",
+      "license_url": "https://github.com/colorlibhq/gentelella/blob/master/LICENSE.txt",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-gentelella-inbox",
+      "category": "experience",
+      "title": "收件箱工作台",
+      "creator": "Gentelella v4",
+      "url": "https://preview.colorlib.com/theme/gentelella/",
+      "source_file": "https://github.com/colorlibhq/gentelella/blob/master/docs/screenshots/readme/inbox.webp",
+      "kind": "demo",
+      "learn": "文件夹、列表与阅读区域",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/gentelella-previews.json",
+        "asset": "R4-gentelella-inbox"
+      },
+      "source_repo": "colorlibhq/gentelella",
+      "source_ref": "master",
+      "source_path": "docs/screenshots/readme/inbox.webp",
+      "upstream_blob": "b538039618133592a5fc526166a3d6f8b2c9fb2c",
+      "license_url": "https://github.com/colorlibhq/gentelella/blob/master/LICENSE.txt",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-gentelella-kanban",
+      "category": "experience",
+      "title": "项目看板",
+      "creator": "Gentelella v4",
+      "url": "https://preview.colorlib.com/theme/gentelella/",
+      "source_file": "https://github.com/colorlibhq/gentelella/blob/master/docs/screenshots/readme/kanban.webp",
+      "kind": "demo",
+      "learn": "状态分组、拖动任务的界面",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/gentelella-previews.json",
+        "asset": "R4-gentelella-kanban"
+      },
+      "source_repo": "colorlibhq/gentelella",
+      "source_ref": "master",
+      "source_path": "docs/screenshots/readme/kanban.webp",
+      "upstream_blob": "1025d2116c3f33d6a4b0587f461e1654de14a168",
+      "license_url": "https://github.com/colorlibhq/gentelella/blob/master/LICENSE.txt",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-flowchart-draw-workspace-dark",
+      "category": "interface",
+      "title": "自由画布 · 深色",
+      "creator": "Flowchart AI v3",
+      "url": "https://flowchart.zeroclickdev.ai/",
+      "source_file": "https://github.com/tmcfarlane/flowchart/blob/main/public/releases/v3.0.0/draw-workspace-dark.png",
+      "kind": "demo",
+      "learn": "浮动工具、连续画布、上下文属性",
+      "style": "专业编辑器",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/flowchart-previews.json",
+        "asset": "R4-flowchart-draw-workspace-dark"
+      },
+      "source_repo": "tmcfarlane/flowchart",
+      "source_ref": "main",
+      "source_path": "public/releases/v3.0.0/draw-workspace-dark.png",
+      "upstream_blob": "099196dcb4938b26cd2bbc5be21336e4b2ff09ac",
+      "license_url": "https://github.com/tmcfarlane/flowchart/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-flowchart-ai-draw-preview-dark",
+      "category": "experience",
+      "title": "AI 绘图方案预览",
+      "creator": "Flowchart AI v3",
+      "url": "https://flowchart.zeroclickdev.ai/",
+      "source_file": "https://github.com/tmcfarlane/flowchart/blob/main/public/releases/v3.0.0/ai-draw-preview-dark.png",
+      "kind": "demo",
+      "learn": "先预览、修改、再插入",
+      "style": "专业编辑器",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/flowchart-previews.json",
+        "asset": "R4-flowchart-ai-draw-preview-dark"
+      },
+      "source_repo": "tmcfarlane/flowchart",
+      "source_ref": "main",
+      "source_path": "public/releases/v3.0.0/ai-draw-preview-dark.png",
+      "upstream_blob": "d9d9c032cc246876a5bf5b214966d802cf01a629",
+      "license_url": "https://github.com/tmcfarlane/flowchart/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-flowchart-architecture-light",
+      "category": "diagram",
+      "title": "现代架构图",
+      "creator": "Flowchart AI v3",
+      "url": "https://flowchart.zeroclickdev.ai/",
+      "source_file": "https://github.com/tmcfarlane/flowchart/blob/main/public/releases/v3.0.0/architecture-light.png",
+      "kind": "demo",
+      "learn": "组件、连线和数据存储",
+      "style": "专业编辑器",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/flowchart-previews.json",
+        "asset": "R4-flowchart-architecture-light"
+      },
+      "source_repo": "tmcfarlane/flowchart",
+      "source_ref": "main",
+      "source_path": "public/releases/v3.0.0/architecture-light.png",
+      "upstream_blob": "13a82cbf298ceddc9dc3c57439bb183deff64b75",
+      "license_url": "https://github.com/tmcfarlane/flowchart/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-flowchart-components-frames-light",
+      "category": "interface",
+      "title": "组件与画布框架",
+      "creator": "Flowchart AI v3",
+      "url": "https://flowchart.zeroclickdev.ai/",
+      "source_file": "https://github.com/tmcfarlane/flowchart/blob/main/public/releases/v3.0.0/components-frames-light.png",
+      "kind": "demo",
+      "learn": "可编辑对象、组件面板和容器",
+      "style": "专业编辑器",
+      "collection": "modern",
+      "era": "2026 项目示例",
+      "review": "source-bytes-checked",
+      "interaction_verified": false,
+      "preview": {
+        "type": "pack",
+        "pack": "media/flowchart-previews.json",
+        "asset": "R4-flowchart-components-frames-light"
+      },
+      "source_repo": "tmcfarlane/flowchart",
+      "source_ref": "main",
+      "source_path": "public/releases/v3.0.0/components-frames-light.png",
+      "upstream_blob": "7674b8712d713b91d3da5faeaa5cdd88b969d3fd",
+      "license_url": "https://github.com/tmcfarlane/flowchart/blob/main/LICENSE",
+      "rights": "上游项目发布的预览图；本地保留原始图像字节与 MIT 许可全文。非独立审美或可用性评测。"
+    },
+    {
+      "id": "R4-UP-01",
+      "category": "interface",
+      "title": "数据工作台 · 深色",
+      "creator": "shadcn/ui",
+      "url": "https://ui.shadcn.com/examples/dashboard",
+      "kind": "demo",
+      "learn": "深色表格与趋势图层级",
+      "style": "高密度专业工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "shadcn-ui/ui",
+      "source_ref": "main",
+      "source_path": "apps/v4/public/examples/dashboard-dark.png",
+      "upstream_blob": "4ca59cf593c8c9a1cb558a5e53bd981e4e593705",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/dashboard-dark.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/dashboard-dark.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-02",
+      "category": "interface",
+      "title": "高密度任务列表",
+      "creator": "shadcn/ui",
+      "url": "https://ui.shadcn.com/examples/tasks",
+      "kind": "demo",
+      "learn": "少量装饰下的筛选、状态和批量操作",
+      "style": "高密度专业工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "shadcn-ui/ui",
+      "source_ref": "main",
+      "source_path": "apps/v4/public/examples/tasks-light.png",
+      "upstream_blob": "951fd037f6638a2745e9b9f1c8cdd3e5e34dd976",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/tasks-light.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/tasks-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-03",
+      "category": "interface",
+      "title": "任务列表 · 深色",
+      "creator": "shadcn/ui",
+      "url": "https://ui.shadcn.com/examples/tasks",
+      "kind": "demo",
+      "learn": "跨主题保持信息关系和视觉优先级",
+      "style": "高密度专业工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "shadcn-ui/ui",
+      "source_ref": "main",
+      "source_path": "apps/v4/public/examples/tasks-dark.png",
+      "upstream_blob": "dbd3ea3b924926aafe2ae2641978165a1d288190",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/tasks-dark.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/tasks-dark.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-04",
+      "category": "experience",
+      "title": "模型实验工作台",
+      "creator": "shadcn/ui",
+      "url": "https://ui.shadcn.com/examples/playground",
+      "kind": "demo",
+      "learn": "主内容与参数面板、运行和结果反馈",
+      "style": "AI 工作台",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "shadcn-ui/ui",
+      "source_ref": "main",
+      "source_path": "apps/v4/public/examples/playground-light.png",
+      "upstream_blob": "eb2e0e4ce23ec803c0cb7a75eab16294eb962ffd",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/playground-light.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/playground-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-05",
+      "category": "interface",
+      "title": "密钥管理工作台",
+      "creator": "Infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "kind": "reference",
+      "learn": "密集表格、克制深色主题与语义状态",
+      "style": "专业开发者工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "Infisical/infisical",
+      "source_ref": "main",
+      "source_path": "img/infisical_github_repo4.png",
+      "upstream_blob": "0f1b6fc8d5d2ff519eb1f9d73e121112c861e6a0",
+      "source_file": "https://github.com/Infisical/infisical/blob/main/img/infisical_github_repo4.png",
+      "license_url": "https://github.com/Infisical/infisical/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/Infisical/infisical/main/img/infisical_github_repo4.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-06",
+      "category": "interface",
+      "title": "手绘白板",
+      "creator": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "kind": "demo",
+      "learn": "降低精确制图的操作门槛、保持画布为主",
+      "style": "自由画布",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "excalidraw/excalidraw",
+      "source_ref": "master",
+      "source_path": ".github/assets/banner-light.png",
+      "upstream_blob": "a310ab399d809c7fc888635e6c33b9165b8aa1dd",
+      "source_file": "https://github.com/excalidraw/excalidraw/blob/master/.github/assets/banner-light.png",
+      "license_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/banner-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-07",
+      "category": "interface",
+      "title": "手绘白板 · 深色",
+      "creator": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "kind": "demo",
+      "learn": "深色自由画布与手绘线条",
+      "style": "自由画布",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "excalidraw/excalidraw",
+      "source_ref": "master",
+      "source_path": ".github/assets/banner-dark.png",
+      "upstream_blob": "242e27aa01067cf797015669f6be23457fc1d50a",
+      "source_file": "https://github.com/excalidraw/excalidraw/blob/master/.github/assets/banner-dark.png",
+      "license_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/banner-dark.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-08",
+      "category": "interface",
+      "title": "代码与画布双视图",
+      "creator": "OpenFlowKit",
+      "url": "https://app.openflowkit.com",
+      "kind": "demo",
+      "learn": "代码与可编辑视觉对象双向同步的布局",
+      "style": "专业编辑器",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "openflowkit/openflowkit",
+      "source_ref": "main",
+      "source_path": "assets/readme/code-dark.png",
+      "upstream_blob": "d8cdfa16f757da071020fec05fe2cb42ff58bc54",
+      "source_file": "https://github.com/openflowkit/openflowkit/blob/main/assets/readme/code-dark.png",
+      "license_url": "https://github.com/openflowkit/openflowkit/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/openflowkit/openflowkit/main/assets/readme/code-dark.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-09",
+      "category": "diagram",
+      "title": "现代架构图式",
+      "creator": "OpenFlowKit",
+      "url": "https://docs.openflowkit.com/diagram-architecture/",
+      "kind": "reference",
+      "learn": "图标、连接线、容器的语义关系",
+      "style": "技术图式",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "openflowkit/openflowkit",
+      "source_ref": "main",
+      "source_path": "assets/readme/types/architecture-light.png",
+      "upstream_blob": "0438240bfe9235b009fec381ab3e080c371fa11f",
+      "source_file": "https://github.com/openflowkit/openflowkit/blob/main/assets/readme/types/architecture-light.png",
+      "license_url": "https://github.com/openflowkit/openflowkit/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/openflowkit/openflowkit/main/assets/readme/types/architecture-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-10",
+      "category": "diagram",
+      "title": "现代序列图式",
+      "creator": "OpenFlowKit",
+      "url": "https://docs.openflowkit.com/diagram-sequence/",
+      "kind": "reference",
+      "learn": "参与者与消息时序的组织",
+      "style": "技术图式",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "openflowkit/openflowkit",
+      "source_ref": "main",
+      "source_path": "assets/readme/types/sequence-light.png",
+      "upstream_blob": "6bd5213a1f985a61a951e3d5f8b750f3b1e34164",
+      "source_file": "https://github.com/openflowkit/openflowkit/blob/main/assets/readme/types/sequence-light.png",
+      "license_url": "https://github.com/openflowkit/openflowkit/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/openflowkit/openflowkit/main/assets/readme/types/sequence-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-11",
+      "category": "graphic",
+      "title": "编辑式首页",
+      "creator": "Editorial UI",
+      "url": "https://eliodengdeng.github.io/editorial-ui-design-tokens/showcase.html",
+      "kind": "demo",
+      "learn": "大字号衬线标题、非对称构图、留白；图片区为原示例占位",
+      "style": "编辑式排版",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "eliodengdeng/editorial-ui-design-tokens",
+      "source_ref": "main",
+      "source_path": "docs/images/showcase-hero.png",
+      "upstream_blob": "f2abf504a647a3dbd8ca8a926e37d6f30e520e36",
+      "source_file": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/docs/images/showcase-hero.png",
+      "license_url": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/eliodengdeng/editorial-ui-design-tokens/main/docs/images/showcase-hero.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-12",
+      "category": "experience",
+      "title": "编辑式切换面板",
+      "creator": "Editorial UI",
+      "url": "https://eliodengdeng.github.io/editorial-ui-design-tokens/showcase.html",
+      "kind": "demo",
+      "learn": "面板切换、稳定空间和内容层级",
+      "style": "编辑式排版",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "eliodengdeng/editorial-ui-design-tokens",
+      "source_ref": "main",
+      "source_path": "docs/images/showcase-edit-panel.png",
+      "upstream_blob": "cdc4ccbcb14d8fe2ce5dff4380d7217e8ec64b71",
+      "source_file": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/docs/images/showcase-edit-panel.png",
+      "license_url": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/eliodengdeng/editorial-ui-design-tokens/main/docs/images/showcase-edit-panel.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-13",
+      "category": "graphic",
+      "title": "展陈式页面",
+      "creator": "Editorial UI",
+      "url": "https://eliodengdeng.github.io/editorial-ui-design-tokens/showcase.html",
+      "kind": "demo",
+      "learn": "网格、分区和杂志式留白",
+      "style": "编辑式排版",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "eliodengdeng/editorial-ui-design-tokens",
+      "source_ref": "main",
+      "source_path": "docs/images/showcase-showroom.png",
+      "upstream_blob": "4eecc00f1dce4c9e1d48ff825c0806820bd5be7b",
+      "source_file": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/docs/images/showcase-showroom.png",
+      "license_url": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/eliodengdeng/editorial-ui-design-tokens/main/docs/images/showcase-showroom.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-14",
+      "category": "graphic",
+      "title": "产品画廊布局",
+      "creator": "Editorial UI",
+      "url": "https://eliodengdeng.github.io/editorial-ui-design-tokens/showcase.html",
+      "kind": "demo",
+      "learn": "统一网格与不同图像占位比例",
+      "style": "编辑式排版",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "eliodengdeng/editorial-ui-design-tokens",
+      "source_ref": "main",
+      "source_path": "docs/images/showcase-product-grid.png",
+      "upstream_blob": "263ec408ac05c525307d467278b013fe8ec2e2ec",
+      "source_file": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/docs/images/showcase-product-grid.png",
+      "license_url": "https://github.com/eliodengdeng/editorial-ui-design-tokens/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/eliodengdeng/editorial-ui-design-tokens/main/docs/images/showcase-product-grid.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-15",
+      "category": "interface",
+      "title": "API 调试工作台",
+      "creator": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "kind": "demo",
+      "learn": "参数、请求、响应和环境在同一工作区组织",
+      "style": "开发者工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "hoppscotch/hoppscotch",
+      "source_ref": "main",
+      "source_path": "packages/hoppscotch-common/public/images/banner-light.png",
+      "upstream_blob": "0e284d3ecc2a30308110c5c1d98e5ea66e26eefd",
+      "source_file": "https://github.com/hoppscotch/hoppscotch/blob/main/packages/hoppscotch-common/public/images/banner-light.png",
+      "license_url": "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/packages/hoppscotch-common/public/images/banner-light.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-16",
+      "category": "interface",
+      "title": "API 调试 · 深色",
+      "creator": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "kind": "demo",
+      "learn": "面向长时间使用的深色界面与代码排版",
+      "style": "开发者工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "hoppscotch/hoppscotch",
+      "source_ref": "main",
+      "source_path": "packages/hoppscotch-common/public/images/banner-dark.png",
+      "upstream_blob": "966ab4b577570cf781a045aab730ba882f198b30",
+      "source_file": "https://github.com/hoppscotch/hoppscotch/blob/main/packages/hoppscotch-common/public/images/banner-dark.png",
+      "license_url": "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/packages/hoppscotch-common/public/images/banner-dark.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-17",
+      "category": "chart",
+      "title": "流量分析工作台",
+      "creator": "OrbynAdmin",
+      "url": "https://orbynadmin.vercel.app",
+      "kind": "demo",
+      "learn": "核心数据与交互式分析图组合",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "masondevx/orbynadmin",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/orbynadmin-analytics.png",
+      "upstream_blob": "e13d771daa555a011376b6ad8ca5b8de3141754e",
+      "source_file": "https://github.com/masondevx/orbynadmin/blob/main/docs/screenshots/orbynadmin-analytics.png",
+      "license_url": "https://github.com/masondevx/orbynadmin/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/masondevx/orbynadmin/main/docs/screenshots/orbynadmin-analytics.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-18",
+      "category": "experience",
+      "title": "项目协作视图",
+      "creator": "OrbynAdmin",
+      "url": "https://orbynadmin.vercel.app",
+      "kind": "demo",
+      "learn": "项目进度、切换视图、卡片信息",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "masondevx/orbynadmin",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/orbynadmin-project-board.png",
+      "upstream_blob": "f8c2f1d4b0bdfcb6175360ec0fc0d118243574fa",
+      "source_file": "https://github.com/masondevx/orbynadmin/blob/main/docs/screenshots/orbynadmin-project-board.png",
+      "license_url": "https://github.com/masondevx/orbynadmin/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/masondevx/orbynadmin/main/docs/screenshots/orbynadmin-project-board.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-19",
+      "category": "interface",
+      "title": "AI 助手界面",
+      "creator": "OrbynAdmin",
+      "url": "https://orbynadmin.vercel.app",
+      "kind": "demo",
+      "learn": "与产品内工作任务相结合的对话界面",
+      "style": "AI 工作台",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "masondevx/orbynadmin",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/orbynadmin-ai-assistant.png",
+      "upstream_blob": "f0e20f70b26a2a7cd3e12ea2cdc2e90ea7d02a35",
+      "source_file": "https://github.com/masondevx/orbynadmin/blob/main/docs/screenshots/orbynadmin-ai-assistant.png",
+      "license_url": "https://github.com/masondevx/orbynadmin/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/masondevx/orbynadmin/main/docs/screenshots/orbynadmin-ai-assistant.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-20",
+      "category": "interface",
+      "title": "数据表格与工具栏",
+      "creator": "OrbynAdmin",
+      "url": "https://orbynadmin.vercel.app",
+      "kind": "demo",
+      "learn": "筛选、列可见性与选择状态",
+      "style": "高密度专业工具",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "masondevx/orbynadmin",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/orbynadmin-data-table.png",
+      "upstream_blob": "14f3d4c8250017051ce57dc7d186d977c4040670",
+      "source_file": "https://github.com/masondevx/orbynadmin/blob/main/docs/screenshots/orbynadmin-data-table.png",
+      "license_url": "https://github.com/masondevx/orbynadmin/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/masondevx/orbynadmin/main/docs/screenshots/orbynadmin-data-table.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-21",
+      "category": "interface",
+      "title": "深色运营工作台",
+      "creator": "OrbynAdmin",
+      "url": "https://orbynadmin.vercel.app",
+      "kind": "demo",
+      "learn": "层级与对比、图形色彩语义",
+      "style": "现代管理模板",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "masondevx/orbynadmin",
+      "source_ref": "main",
+      "source_path": "docs/screenshots/orbynadmin-dark-mode.png",
+      "upstream_blob": "0aa9f785c8527b9bb7231c149917e4d472954311",
+      "source_file": "https://github.com/masondevx/orbynadmin/blob/main/docs/screenshots/orbynadmin-dark-mode.png",
+      "license_url": "https://github.com/masondevx/orbynadmin/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/masondevx/orbynadmin/main/docs/screenshots/orbynadmin-dark-mode.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-22",
+      "category": "presentation",
+      "title": "技术演示封面",
+      "creator": "Slidev Noninsurance",
+      "url": "https://github.com/alili/slidev-theme-noninsurance",
+      "kind": "reference",
+      "learn": "主标题和醒目色彩的组合",
+      "style": "演示视觉",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "alili/slidev-theme-noninsurance",
+      "source_ref": "main",
+      "source_path": "assets/01-cover.png",
+      "upstream_blob": "1c2c88e0093cc46d50954eb98956818a874ca8cb",
+      "source_file": "https://github.com/alili/slidev-theme-noninsurance/blob/main/assets/01-cover.png",
+      "license_url": "https://github.com/alili/slidev-theme-noninsurance/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/alili/slidev-theme-noninsurance/main/assets/01-cover.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-23",
+      "category": "presentation",
+      "title": "指标页",
+      "creator": "Slidev Noninsurance",
+      "url": "https://github.com/alili/slidev-theme-noninsurance",
+      "kind": "reference",
+      "learn": "适合汇报场景的重点数值布局",
+      "style": "演示视觉",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "alili/slidev-theme-noninsurance",
+      "source_ref": "main",
+      "source_path": "assets/02-metrics.png",
+      "upstream_blob": "e1858260c20b83f69cc4806ed451e5f2f6b994bd",
+      "source_file": "https://github.com/alili/slidev-theme-noninsurance/blob/main/assets/02-metrics.png",
+      "license_url": "https://github.com/alili/slidev-theme-noninsurance/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/alili/slidev-theme-noninsurance/main/assets/02-metrics.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-24",
+      "category": "presentation",
+      "title": "数据图与文字同页",
+      "creator": "Slidev Noninsurance",
+      "url": "https://github.com/alili/slidev-theme-noninsurance",
+      "kind": "reference",
+      "learn": "视觉证据与解释的左右结构",
+      "style": "演示视觉",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "alili/slidev-theme-noninsurance",
+      "source_ref": "main",
+      "source_path": "assets/03-sankey.png",
+      "upstream_blob": "076c9989d71f4a0ba905485642cd9414eae02af5",
+      "source_file": "https://github.com/alili/slidev-theme-noninsurance/blob/main/assets/03-sankey.png",
+      "license_url": "https://github.com/alili/slidev-theme-noninsurance/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/alili/slidev-theme-noninsurance/main/assets/03-sankey.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-25",
+      "category": "presentation",
+      "title": "代码与解释同页",
+      "creator": "Slidev Noninsurance",
+      "url": "https://github.com/alili/slidev-theme-noninsurance",
+      "kind": "reference",
+      "learn": "技术细节和主结论的排版",
+      "style": "演示视觉",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "alili/slidev-theme-noninsurance",
+      "source_ref": "main",
+      "source_path": "assets/07-code-cols.png",
+      "upstream_blob": "ffe8075da6745fd7e806905e1e9a753367c63395",
+      "source_file": "https://github.com/alili/slidev-theme-noninsurance/blob/main/assets/07-code-cols.png",
+      "license_url": "https://github.com/alili/slidev-theme-noninsurance/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/alili/slidev-theme-noninsurance/main/assets/07-code-cols.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-26",
+      "category": "presentation",
+      "title": "技术里程碑页",
+      "creator": "Slidev Noninsurance",
+      "url": "https://github.com/alili/slidev-theme-noninsurance",
+      "kind": "reference",
+      "learn": "时间线与里程碑在一页内呈现",
+      "style": "演示视觉",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "alili/slidev-theme-noninsurance",
+      "source_ref": "main",
+      "source_path": "assets/08-timeline.png",
+      "upstream_blob": "ddebb0e70699539fb9840b8f06892b28dcab048f",
+      "source_file": "https://github.com/alili/slidev-theme-noninsurance/blob/main/assets/08-timeline.png",
+      "license_url": "https://github.com/alili/slidev-theme-noninsurance/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/alili/slidev-theme-noninsurance/main/assets/08-timeline.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-27",
+      "category": "science",
+      "title": "科研海报 · 双栏",
+      "creator": "Pollux",
+      "url": "https://github.com/taka255/pollux#gallery",
+      "kind": "reference",
+      "learn": "信息密度、段落、图表的整体组织",
+      "style": "科研版式",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "taka255/pollux",
+      "source_ref": "main",
+      "source_path": "gallery/steel-blue-en.png",
+      "upstream_blob": "6e4a542e28e58408c3e856b1054b8cd1da88ac94",
+      "source_file": "https://github.com/taka255/pollux/blob/main/gallery/steel-blue-en.png",
+      "license_url": "https://github.com/taka255/pollux/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/taka255/pollux/main/gallery/steel-blue-en.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-28",
+      "category": "science",
+      "title": "科研海报 · 日英混排",
+      "creator": "Pollux",
+      "url": "https://github.com/taka255/pollux#gallery",
+      "kind": "reference",
+      "learn": "东亚文字与英文数字图表的混排",
+      "style": "科研版式",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "taka255/pollux",
+      "source_ref": "main",
+      "source_path": "gallery/steel-blue-ja.png",
+      "upstream_blob": "feda559ce4ff8ad343fa75c16d1498d177d3e920",
+      "source_file": "https://github.com/taka255/pollux/blob/main/gallery/steel-blue-ja.png",
+      "license_url": "https://github.com/taka255/pollux/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/taka255/pollux/main/gallery/steel-blue-ja.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-UP-29",
+      "category": "graphic",
+      "title": "现代 AI 组件视觉",
+      "creator": "Kokonut UI",
+      "url": "https://kokonutui.com/",
+      "kind": "demo",
+      "learn": "组件展示图，观察动效、色彩和层级的方向；非完整软件界面",
+      "style": "动效与表达",
+      "collection": "modern",
+      "era": "当代项目参考",
+      "review": "upstream-preview-bytes-checked",
+      "interaction_verified": false,
+      "source_repo": "kokonut-labs/kokonutui",
+      "source_ref": "main",
+      "source_path": "app/opengraph-image.png",
+      "upstream_blob": "8f44bdd48d4796141c069d8829bd26edae6f9895",
+      "source_file": "https://github.com/kokonut-labs/kokonutui/blob/main/app/opengraph-image.png",
+      "license_url": "https://github.com/kokonut-labs/kokonutui/blob/main/LICENSE",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/kokonut-labs/kokonutui/main/app/opengraph-image.png"
+      },
+      "rights": "项目官方仓库中的上游预览图，本站只按需链接原文件，不镜像。上游仓库许可见链接；品牌和第三方元素权利仍归各自权利人。"
+    },
+    {
+      "id": "R4-ACADEMIC-REFERENCE",
+      "category": "science",
+      "title": "现代学术模型图参考集",
+      "creator": "Academic Diagram Skill",
+      "url": "https://github.com/plbbl/academic-diagram-skill",
+      "kind": "reference",
+      "learn": "2025–2026 论文方法图的重绘与结构组织；示例不是原作者图，也不等于已复现实验。",
+      "collection": "foundation",
+      "style": "学术制图",
+      "preview": {
+        "type": "schematic",
+        "variant": "science"
+      },
+      "rights": "上游明确说明 MIT 不覆盖展示图或参考论文图；仅链接，不嵌入图像。",
+      "review": "source-rights-checked",
+      "interaction_verified": false
+    },
+    {
+      "id": "R4-SCHOLARLY-REFERENCE",
+      "category": "presentation",
+      "title": "学术演示布局与讲述",
+      "creator": "Slidev Theme Scholarly",
+      "url": "https://scholarly.jxpeng.dev/",
+      "kind": "demo",
+      "learn": "2026 年学术演示布局体系：论文摘要、方法、实验与答辩。",
+      "collection": "foundation",
+      "style": "科研演示",
+      "preview": {
+        "type": "schematic",
+        "variant": "slide"
+      },
+      "rights": "仅提供原站入口；未核对具体预览素材的权利。",
+      "review": "source-entry-checked",
+      "interaction_verified": false
+    },
     {
       "id": "R3-C4-01",
       "category": "diagram",
@@ -18,7 +1622,14 @@
       "upstream_blob": "d4b25d8ca44db4b5112e468d8bfe7eddcbd5c394",
       "source_file": "https://github.com/simonbrowndotje/c4model/blob/master/images/examples/SystemContext.png",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "local_preview": "media/R3-C4-01.svg"
+      "local_preview": "media/R3-C4-01.svg",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "local-file",
+        "url": "media/R3-C4-01.svg"
+      }
     },
     {
       "id": "R3-C4-02",
@@ -36,7 +1647,14 @@
       "upstream_blob": "a986f96e9a9f388be6bfa390cf63cdf78ffdd53f",
       "source_file": "https://github.com/simonbrowndotje/c4model/blob/master/images/examples/Containers.png",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "local_preview": "media/R3-C4-02.svg"
+      "local_preview": "media/R3-C4-02.svg",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "local-file",
+        "url": "media/R3-C4-02.svg"
+      }
     },
     {
       "id": "R3-C4-03",
@@ -54,7 +1672,14 @@
       "upstream_blob": "c7578180adeb6e5d0933e606a7fbd9399b3550b9",
       "source_file": "https://github.com/simonbrowndotje/c4model/blob/master/images/examples/Components.png",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "local_preview": "media/R3-C4-03.svg"
+      "local_preview": "media/R3-C4-03.svg",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "local-file",
+        "url": "media/R3-C4-03.svg"
+      }
     },
     {
       "id": "R3-H-01",
@@ -68,7 +1693,14 @@
       "rights": "Commons 公有领域标记；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "schematic",
+        "variant": "flow"
+      }
     },
     {
       "id": "R3-H-02",
@@ -82,7 +1714,14 @@
       "rights": "Commons 公有领域标记；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "schematic",
+        "variant": "polar"
+      }
     },
     {
       "id": "R3-H-03",
@@ -96,7 +1735,14 @@
       "rights": "逐件查权利；仅馆藏入口",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "schematic",
+        "variant": "charts"
+      }
     },
     {
       "id": "R3-H-04",
@@ -110,7 +1756,14 @@
       "rights": "逐件查权利；仅馆藏入口",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "schematic",
+        "variant": "poster"
+      }
     },
     {
       "id": "R3-H-05",
@@ -124,7 +1777,14 @@
       "rights": "逐件核对 OA 标志；仅馆藏入口",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "classic",
+      "style": "经典与基础资料",
+      "era": "历史或经典资料",
+      "preview": {
+        "type": "schematic",
+        "variant": "poster"
+      }
     },
     {
       "id": "R3-UI-01",
@@ -135,10 +1795,20 @@
       "kind": "demo",
       "file": null,
       "learn": "导航、概要、图表、表格的组合。",
-      "rights": "仅链接",
+      "rights": "上游 shadcn/ui 官方示例预览；同主题 dashboard 示例。仅链接上游图像，未镜像。",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/dashboard-light.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "upstream_blob": "fca14b5b4709f792b1d5261f8412ee36d75867d6",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "upstream",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/dashboard-light.png"
+      }
     },
     {
       "id": "R3-UI-02",
@@ -152,7 +1822,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "sidebar"
+      }
     },
     {
       "id": "R3-UI-03",
@@ -163,10 +1840,20 @@
       "kind": "demo",
       "file": null,
       "learn": "表单和图片的空间分配、层级。",
-      "rights": "仅链接",
+      "rights": "上游 shadcn/ui 官方示例预览；同项目认证示例，不是该 Blocks 集合的精确截图。仅链接上游图像，未镜像。",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "source_file": "https://github.com/shadcn-ui/ui/blob/main/apps/v4/public/examples/authentication-light.png",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "upstream_blob": "30969c761c68c132cac6a11f597ebb203dafbb2c",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "related",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/apps/v4/public/examples/authentication-light.png"
+      }
     },
     {
       "id": "R3-UI-04",
@@ -180,7 +1867,14 @@
       "rights": "商业产品文档；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "board"
+      }
     },
     {
       "id": "R3-UI-05",
@@ -194,7 +1888,14 @@
       "rights": "商业产品文档；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "menu"
+      }
     },
     {
       "id": "R3-UI-06",
@@ -208,7 +1909,14 @@
       "rights": "商业产品文档；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "nav"
+      }
     },
     {
       "id": "R3-UI-07",
@@ -222,7 +1930,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "combobox"
+      }
     },
     {
       "id": "R3-UI-08",
@@ -236,7 +1951,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "tree"
+      }
     },
     {
       "id": "R3-UI-09",
@@ -250,7 +1972,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "detail"
+      }
     },
     {
       "id": "R3-UX-01",
@@ -264,7 +1993,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "check"
+      }
     },
     {
       "id": "R3-UX-02",
@@ -278,7 +2014,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "tasks"
+      }
     },
     {
       "id": "R3-UX-03",
@@ -292,7 +2035,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "steps"
+      }
     },
     {
       "id": "R3-D-01",
@@ -306,7 +2056,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "overview"
+      }
     },
     {
       "id": "R3-D-02",
@@ -320,7 +2077,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "brush"
+      }
     },
     {
       "id": "R3-D-03",
@@ -334,7 +2098,14 @@
       "rights": "逐示例核对数据和代码权利；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "charts"
+      }
     },
     {
       "id": "R3-D-04",
@@ -348,7 +2119,14 @@
       "rights": "MIT 不自动涵盖 FT 内容及品牌；仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "charts"
+      }
     },
     {
       "id": "R3-S-01",
@@ -362,7 +2140,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "science"
+      }
     },
     {
       "id": "R3-S-02",
@@ -376,7 +2161,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "panels"
+      }
     },
     {
       "id": "R3-S-03",
@@ -390,7 +2182,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "colors"
+      }
     },
     {
       "id": "R3-G-01",
@@ -404,7 +2203,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "layout"
+      }
     },
     {
       "id": "R3-P-01",
@@ -418,7 +2224,14 @@
       "rights": "仅链接",
       "review": "reference-research",
       "interaction_verified": false,
-      "publication": "owner-review-required"
+      "publication": "owner-review-required",
+      "collection": "foundation",
+      "style": "交互与信息设计规范",
+      "era": "基础参考",
+      "preview": {
+        "type": "schematic",
+        "variant": "slide"
+      }
     }
   ]
 }
