@@ -7,3 +7,7 @@
 .edition small{display:block;margin-top:12px;color:#615952}
 .edition-links{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:650}
 @media(max-width:600px){.edition{grid-template-columns:1fr;padding:16px}.edition picture{max-width:210px}.edition-links a{padding-block:4px}}
+.edition-art { display: block; background: white; padding: 8px; }
+.capture-controls { display: flex; flex-basis: 100%; flex-wrap: wrap; gap: 8px; }
+.capture-controls button { padding: 7px 12px; }
+@media (max-width: 600px) { .edition-art { max-width: 260px; } }

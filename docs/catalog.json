@@ -40,7 +40,8 @@
       "rights_status": "asset-licensed-archived",
       "preview": {
         "type": "local-file",
-        "url": "media/plos-fcd/figure-1.png"
+        "url": "media/plos-fcd/figure-1.png",
+        "thumbnail": "media/plos-fcd/figure-1-thumb.webp"
       }
     },
     {
@@ -68,7 +69,8 @@
       "rights_status": "asset-licensed-archived",
       "preview": {
         "type": "local-file",
-        "url": "media/plos-fcd/figure-2.png"
+        "url": "media/plos-fcd/figure-2.png",
+        "thumbnail": "media/plos-fcd/figure-2-thumb.webp"
       }
     },
     {

@@ -5,9 +5,9 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const a=(url,txt)=>{const n=el("a",null,txt);n.href=url;n.target="_blank";n.rel="noopener noreferrer";return n};
 const validHttp=url=>{try{return ["http:","https:"].includes(new URL(url).protocol)}catch{return false}};
 const categories={interface:"软件界面",experience:"交互流程",chart:"数据表达",diagram:"架构图",science:"科研绘图",presentation:"演示文档",graphic:"平面设计"};
-const labels={pack:"上游原图 · 本地",upstream:"上游预览",related:"同项目相关图","local-file":"上游原图 · 本地",schematic:"结构示意 · 非原站图"};
+const labels={capture:"原站操作实截 · 本站采集",pack:"上游原图 · 本地",upstream:"上游预览",related:"同项目相关图","local-file":"上游原图 · 本地",schematic:"结构示意 · 非原站图"};
 const key="design-kit-ref-v3";let prefs={};try{const v=JSON.parse(localStorage.getItem(key)||"{}");if(v&&typeof v==="object"&&!Array.isArray(v))prefs=v}catch{}
-let all=[],collection=location.hash==="#batch-v07"?"batch-v07":"modern",page=1,observer=null;const perPage=24,packCache=new Map();
+let all=[],collection=["#batch-v07","#batch-v08"].includes(location.hash)?location.hash.slice(1):"modern",page=1,observer=null;const perPage=24,packCache=new Map();
 const sourceSelect=$("#source"),categorySelect=$("#category"),typeSelect=$("#preview-type"),query=$("#q"),grid=$("#grid"),count=$("#count"),more=$("#more"),dialog=$("#viewer");
 function schematic(v){
 const W=480,H=300,ink="#53657e",lite="#dce4ef",blue="#5d87cf",green="#8aab9d",bg="#f5f7fb";
@@ -48,14 +48,19 @@ return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent('<svg xmlns="http:
 }
 function fallbackVariant(r){return ({interface:"detail",experience:"tasks",chart:"charts",diagram:"flow",science:"science",presentation:"slide",graphic:"layout"})[r.category]||"layout"}
 function pack(path){if(!packCache.has(path)){packCache.set(path,fetch(path).then(r=>{if(!r.ok)throw Error("preview pack "+r.status);return r.json()}).catch(e=>{packCache.delete(path);throw e}))}return packCache.get(path)}
-async function imageSrc(r){const p=r.preview;if(p.type==="pack"){const doc=await pack(p.pack),src=doc.images?.[p.asset]?.data_uri;if(!src||!/^data:image\/(?:png|webp|jpeg);base64,/.test(src))throw Error("missing preview");return src}if(p.type==="schematic")return schematic(p.variant);if(p.type==="local-file")return p.url;if((p.type==="upstream"||p.type==="related")&&validHttp(p.url))return p.url;throw Error("invalid preview")}
-async function loadPreview(r,img,tag){try{const src=await imageSrc(r);img.onerror=()=>{img.onerror=null;img.src=schematic(fallbackVariant(r));if(tag)tag.textContent="原图加载失败 · 结构示意";img.dataset.fallback="true"};img.src=src}catch{img.src=schematic(fallbackVariant(r));img.dataset.fallback="true";if(tag)tag.textContent="原图加载失败 · 结构示意"}}
+async function imageSrc(r, thumbnail){const p=r.preview;if(thumbnail && p.thumbnail)return p.thumbnail;if(p.type==="pack"){const doc=await pack(p.pack),src=doc.images?.[p.asset]?.data_uri;if(!src||!/^data:image\/(?:png|webp|jpeg);base64,/.test(src))throw Error("missing preview");return src}if(p.type==="schematic")return schematic(p.variant);if(["local-file","capture"].includes(p.type))return p.url;if((p.type==="upstream"||p.type==="related")&&validHttp(p.url))return p.url;throw Error("invalid preview")}
+async function loadPreview(r,img,tag,thumbnail=false){try{const src=await imageSrc(r,thumbnail);img.onerror=()=>{img.onerror=null;img.src=schematic(fallbackVariant(r));if(tag)tag.textContent="原图加载失败 · 结构示意";img.dataset.fallback="true"};img.src=src}catch{img.src=schematic(fallbackVariant(r));img.dataset.fallback="true";if(tag)tag.textContent="原图加载失败 · 结构示意"}}
 function prefText(){const n=Object.keys(prefs).length;$("#pref-count").textContent=n+" 条本地反馈";$("#export").disabled=n===0}
 function togglePref(r,choice,like,skip){if(prefs[r.id]?.choice===choice)delete prefs[r.id];else prefs[r.id]={asset_id:r.id,choice,scope:"this-reference",created_at:new Date().toISOString()};try{localStorage.setItem(key,JSON.stringify(prefs))}catch{}like.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="like"));skip.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="skip"));prefText()}
 function studyLink(r) {
-  if (r.id !== "R7-PENPOT-boards") return null;
-  const link = el("a", null, "体验本站画板原型 →");
-  link.href = "board-study.html";
+  const studies = {
+    "R7-PENPOT-boards": ["board-study.html", "体验本站画板原型 →"],
+    "R8-PLOS-heatmaps": ["figure-study.html", "进入读图实验 →"]
+  };
+  const study = studies[r.id];
+  if (!study) return null;
+  const link = el("a", null, study[1]);
+  link.href = study[0];
   return link;
 }
 function evidence(r) {
@@ -65,17 +70,90 @@ function evidence(r) {
   if (r.motion_url) parts.push("附原站操作录像");
   return parts.join(" · ");
 }
-function show(r){$("#viewer-title").textContent=r.title;$("#viewer-caption").textContent=r.creator+" / "+(labels[r.preview.type]||r.preview.type);const frame=$("#viewer-img");frame.replaceChildren();const img=el("img");img.alt=r.title;img.referrerPolicy="no-referrer";frame.append(img);loadPreview(r,img,$("#viewer-caption"));const foot=$("#viewer-foot");foot.replaceChildren(a(r.url,r.kind==="demo"?"前往原站体验 ↗":"查看原始资料 ↗"));if(r.source_file&&validHttp(r.source_file))foot.append(a(r.source_file,"上游图像 ↗"));if(r.license_url&&validHttp(r.license_url))foot.append(a(r.license_url,"许可与权利 ↗"));if(r.motion_url&&validHttp(r.motion_url))foot.append(a(r.motion_url,"原站操作录像 ↗"));foot.append(el("span",null,r.rights||"未完成素材权利核查。"));const study=studyLink(r);if(study)foot.append(study);dialog.showModal()}
-function card(r){const art=el("article","card"),preview=el("button","preview");preview.type="button";preview.dataset.type=r.preview.type;preview.setAttribute("aria-label","放大 "+r.title);const img=el("img");img.alt=r.title+" — "+labels[r.preview.type];img.decoding="async";img.loading="lazy";img.referrerPolicy="no-referrer";const tag=el("span","preview-label",labels[r.preview.type]);preview.append(img,tag);preview.addEventListener("click",()=>show(r));const body=el("div","body"),top=el("div","topline");top.append(el("span",null,r.creator),el("span",null,categories[r.category]||r.category));const title=el("h2",null,r.title),desc=el("p","description",r.learn);const actions=el("div","actions");actions.append(a(r.url,r.kind==="demo"?"原站体验 ↗":"原站资料 ↗"));const like=el("button",null,"值得参考"),skip=el("button",null,"不适合我");like.type=skip.type="button";like.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="like"));skip.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="skip"));like.onclick=()=>togglePref(r,"like",like,skip);skip.onclick=()=>togglePref(r,"skip",like,skip);actions.append(like,skip);const details=el("details","detail"),summary=el("summary",null,"出处与使用边界");details.append(summary,el("p",null,r.id+" · "+(r.style||"基础研究参考")),el("p",null,r.rights||"未完成素材权利核查。"));if(r.source_file&&validHttp(r.source_file))details.append(a(r.source_file,"原始预览文件 ↗"));if(r.license_url&&validHttp(r.license_url)){details.append(el("p",null,""),a(r.license_url,"来源许可 ↗"))}if(r.motion_url&&validHttp(r.motion_url)){details.append(el("p",null,""),a(r.motion_url,"原站操作录像 ↗"));}if(r.kind==="demo")details.append(el("p",null,"提供上游体验入口；尚未独立完成交互可用性验证。"));const note=evidence(r);if(note)details.append(el("p",null,note));const study=studyLink(r);if(study)actions.prepend(study);body.append(top,title,desc,actions,details);art.append(preview,body);if(observer){preview._load=()=>loadPreview(r,img,tag);observer.observe(preview)}else loadPreview(r,img,tag);return art}
+function sourceAction(r, label) {
+  return a(r.operation?.url || r.url, label);
+}
+function noticeLink(r) {
+  const link = el("a", null, "本站署名与修改说明");
+  link.href = r.notice;
+  return link;
+}
+function show(r) {
+  $("#viewer-title").textContent = r.title;
+  const caption = el("span", null, r.creator + " / " + labels[r.preview.type]);
+  $("#viewer-caption").replaceChildren(caption);
+  const frame = $("#viewer-img");
+  const img = el("img");
+  img.alt = r.title;
+  img.referrerPolicy = "no-referrer";
+  frame.replaceChildren(img);
+  const foot = $("#viewer-foot");
+  foot.replaceChildren();
+  if (r.operation) {
+    const controls = el("div", "capture-controls");
+    controls.setAttribute("role", "group");
+    controls.setAttribute("aria-label", "查看实测操作状态");
+    for (const state of r.operation.states) {
+      const button = el("button", null, state.label);
+      button.type = "button";
+      button.setAttribute("aria-pressed", String(state.url === r.preview.url));
+      button.onclick = () => {
+        for (const item of controls.children) item.setAttribute("aria-pressed", String(item === button));
+        img.alt = r.title + " · " + state.label;
+        img.src = state.url;
+      };
+      controls.append(button);
+    }
+    img.alt = r.title + " · " + r.operation.states.find(state => state.url === r.preview.url).label;
+    foot.append(controls, el("span", null, r.operation.steps.join(" ")));
+  }
+  loadPreview(r, img, caption);
+  foot.append(sourceAction(r, r.kind === "demo" ? "前往原站体验 ↗" : "查看原始资料 ↗"));
+  if (r.source_file && validHttp(r.source_file)) foot.append(a(r.source_file, "上游图像 ↗"));
+  if (r.license_url && validHttp(r.license_url)) foot.append(a(r.license_url, "许可与权利 ↗"));
+  if (r.notice) foot.append(noticeLink(r));
+  if (r.motion_url && validHttp(r.motion_url)) foot.append(a(r.motion_url, "原站操作录像 ↗"));
+  foot.append(el("span", null, r.rights || "未完成素材权利核查。"));
+  const study = studyLink(r);
+  if (study) foot.append(study);
+  dialog.showModal();
+}
+function card(r){const art=el("article","card"),preview=el("button","preview");preview.type="button";preview.dataset.type=r.preview.type;preview.setAttribute("aria-label","放大 "+r.title);const img=el("img");img.alt=r.title+" — "+labels[r.preview.type];img.decoding="async";img.loading="lazy";img.referrerPolicy="no-referrer";const tag=el("span","preview-label",labels[r.preview.type]);preview.append(img,tag);preview.addEventListener("click",()=>show(r));const body=el("div","body"),top=el("div","topline");top.append(el("span",null,r.creator),el("span",null,categories[r.category]||r.category));const title=el("h2",null,r.title),desc=el("p","description",r.learn);const actions=el("div","actions");actions.append(sourceAction(r,r.kind==="demo"?"原站体验 ↗":"原站资料 ↗"));const like=el("button",null,"值得参考"),skip=el("button",null,"不适合我");like.type=skip.type="button";like.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="like"));skip.setAttribute("aria-pressed",String(prefs[r.id]?.choice==="skip"));like.onclick=()=>togglePref(r,"like",like,skip);skip.onclick=()=>togglePref(r,"skip",like,skip);actions.append(like,skip);const details=el("details","detail"),summary=el("summary",null,"出处与使用边界");details.append(summary,el("p",null,r.id+" · "+(r.style||"基础研究参考")),el("p",null,r.rights||"未完成素材权利核查。"));if(r.source_file&&validHttp(r.source_file))details.append(a(r.source_file,"原始预览文件 ↗"));if(r.license_url&&validHttp(r.license_url)){details.append(el("p",null,""),a(r.license_url,"来源许可 ↗"))}if(r.motion_url&&validHttp(r.motion_url)){details.append(el("p",null,""),a(r.motion_url,"原站操作录像 ↗"));}if(r.notice)details.append(el("p",null,""),noticeLink(r));
+if(r.operation){
+  details.append(el("p",null,r.operation.tested_on+" · "+r.operation.environment),el("p",null,r.operation.steps.join(" ")),a(r.url,"上游模式说明 ↗"));
+}else if(r.kind==="demo"){
+  details.append(el("p",null,"提供上游体验入口，独立任务验证待补。"));
+}
+const note=evidence(r);if(note)details.append(el("p",null,note));const study=studyLink(r);if(study)actions.prepend(study);body.append(top,title,desc,actions,details);art.append(preview,body);if(observer){preview._load=()=>loadPreview(r,img,tag,true);observer.observe(preview)}else loadPreview(r,img,tag,true);return art}
 function roundRobin(xs){const groups=new Map();for(const r of xs){if(!groups.has(r.creator))groups.set(r.creator,[]);groups.get(r.creator).push(r)}const out=[];while(groups.size){for(const [k,v] of groups){out.push(v.shift());if(!v.length)groups.delete(k)}}return out}
-function visible(){const needle=query.value.trim().toLowerCase(),cat=categorySelect.value,src=sourceSelect.value,type=typeSelect.value;return all.filter(r=>(collection==="all"||collection==="batch-v07"&&r.id.startsWith("R7-")||collection==="demos"&&r.kind==="demo"||collection==="liked"&&prefs[r.id]?.choice==="like"||r.collection===collection)&&(!cat||r.category===cat)&&(!src||r.creator===src)&&(!type||type==="original"&&r.preview.type!=="schematic"||type==="local"&&["pack","local-file"].includes(r.preview.type)||r.preview.type===type)&&(!needle||[r.title,r.creator,r.learn,r.style,r.category,r.id].join(" ").toLowerCase().includes(needle)))}
+function visible(){const needle=query.value.trim().toLowerCase(),cat=categorySelect.value,src=sourceSelect.value,type=typeSelect.value;return all.filter(r=>(collection==="all"||collection==="batch-v08"&&r.batch==="v0.8"||collection==="batch-v07"&&r.id.startsWith("R7-")||collection==="demos"&&r.kind==="demo"||collection==="liked"&&prefs[r.id]?.choice==="like"||r.collection===collection)&&(!cat||r.category===cat)&&(!src||r.creator===src)&&(!type||type==="original"&&r.preview.type!=="schematic"||type==="local"&&["pack","local-file"].includes(r.preview.type)||r.preview.type===type)&&(!needle||[r.title,r.creator,r.learn,r.style,r.category,r.id].join(" ").toLowerCase().includes(needle)))}
 function render(reset=true){if(reset)page=1;if(observer)observer.disconnect();observer=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){observer.unobserve(e.target);e.target._load?.()}},{rootMargin:"240px"}):null;const rows=roundRobin(visible());grid.replaceChildren();for(const r of rows.slice(0,page*perPage))grid.append(card(r));if(!rows.length)grid.append(el("div","empty","没有匹配的条目。试试其他类别或关键词。"));count.textContent=rows.length+" 个匹配 / "+all.length+" 个条目";more.hidden=rows.length<=page*perPage;more.textContent="继续浏览 · "+Math.max(0,rows.length-page*perPage)+" 个剩余";for(const b of document.querySelectorAll("[data-collection]"))b.setAttribute("aria-pressed",String(b.dataset.collection===collection));prefText()}
 function options(node,values){for(const [value,label] of values){const op=el("option",null,label);op.value=value;node.append(op)}}
-async function init(){try{const res=await fetch("catalog.json",{cache:"no-cache"});if(!res.ok)throw Error("catalog "+res.status);const data=await res.json();all=data.records;if(!Array.isArray(all)||all.some(r=>!r.id||!r.preview||!r.collection))throw Error("invalid catalog");$("#stat-total").textContent=all.length;$("#stat-modern").textContent=all.filter(r=>r.collection==="modern").length;$("#stat-local").textContent=all.filter(r=>["pack","local-file"].includes(r.preview.type)).length;options(categorySelect,Object.entries(categories));options(sourceSelect,[...new Set(all.map(r=>r.creator))].sort().map(x=>[x,x]));for(const b of document.querySelectorAll("[data-collection]"))b.onclick=()=>{collection=b.dataset.collection;sourceSelect.value="";categorySelect.value="";typeSelect.value="";query.value="";render()};$("#batch-link").addEventListener("click", e => {
+async function init(){try{const res=await fetch("catalog.json",{cache:"no-cache"});if(!res.ok)throw Error("catalog "+res.status);const data=await res.json();all=data.records;if(!Array.isArray(all)||all.some(r=>!r.id||!r.preview||!r.collection))throw Error("invalid catalog");$("#stat-total").textContent=all.length;$("#stat-modern").textContent=all.filter(r=>r.collection==="modern").length;$("#stat-local").textContent=all.filter(r=>["pack","local-file"].includes(r.preview.type)).length;options(categorySelect,Object.entries(categories));options(sourceSelect,[...new Set(all.map(r=>r.creator))].sort().map(x=>[x,x]));function selectCollection(value) {
+  collection = value;
+  sourceSelect.value = categorySelect.value = typeSelect.value = query.value = "";
+  render();
+}
+function choose(value) {
+  selectCollection(value);
+  const url = new URL(location.href);
+  if (value.startsWith("batch-")) url.hash = value;
+  else if (url.hash.startsWith("#batch-")) url.hash = "";
+  if (url.href !== location.href) history.replaceState(null, "", url);
+}
+for (const tab of document.querySelectorAll("[data-collection]")) {
+  tab.onclick = () => choose(tab.dataset.collection);
+}
+window.addEventListener("hashchange", () => {
+  const tab = [...document.querySelectorAll("[data-collection]")].find(node => "#" + node.dataset.collection === location.hash);
+  if (tab) selectCollection(tab.dataset.collection);
+  else if (!location.hash) selectCollection("modern");
+});
+$("#batch-link").addEventListener("click", e => {
   e.preventDefault();
-  const tab = document.querySelector('[data-collection="batch-v07"]');
+  const tab = document.querySelector('[data-collection="batch-v08"]');
   tab.click();
   tab.focus();
   document.getElementById("catalog").scrollIntoView({block:"start"});
-});for(const node of [categorySelect,sourceSelect,typeSelect])node.addEventListener("change",()=>render());query.addEventListener("input",()=>render());more.addEventListener("click",()=>{page++;render(false)});$("#clear").addEventListener("click",()=>{collection="all";query.value=categorySelect.value=sourceSelect.value=typeSelect.value="";render()});$("#close-viewer").onclick=()=>dialog.close();dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});$("#export").onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({private:true,records:Object.values(prefs)},null,2)],{type:"application/json"}));const download=el("a");download.href=url;download.download="design-kit-reference-feedback.json";download.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};render()}catch(e){grid.replaceChildren(el("div","error","资源索引加载失败。请使用 GitHub Pages 地址或在本地通过 HTTP 服务打开；不要直接用 file:// 打开新版首页。"));count.textContent=String(e.message)}}
+});for(const node of [categorySelect,sourceSelect,typeSelect])node.addEventListener("change",()=>render());query.addEventListener("input",()=>render());more.addEventListener("click",()=>{page++;render(false)});$("#clear").addEventListener("click",()=>{choose("all")});$("#close-viewer").onclick=()=>dialog.close();dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});$("#export").onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({private:true,records:Object.values(prefs)},null,2)],{type:"application/json"}));const download=el("a");download.href=url;download.download="design-kit-reference-feedback.json";download.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};render()}catch(e){grid.replaceChildren(el("div","error","资源索引加载失败。请使用 GitHub Pages 地址或在本地通过 HTTP 服务打开；不要直接用 file:// 打开新版首页。"));count.textContent=String(e.message)}}
 init();

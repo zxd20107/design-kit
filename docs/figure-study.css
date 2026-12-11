@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.65 "Source Sans 3", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #262923;
+  background: #f7f7f1;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main, nav { width: min(1280px, 92%); margin: auto; }
+nav { display: flex; justify-content: space-between; padding: 18px 0; border-bottom: 1px solid #cecec2; }
+a { color: #37533f; text-underline-offset: .23em; }
+nav a { text-decoration: none; }
+header { margin: clamp(28px, 5vw, 64px) 0 26px; }
+.byline { font-family: Georgia, serif; font-style: italic; color: #56624f; }
+h1 { font-family: "Noto Serif CJK SC", Georgia, serif; font-size: clamp(32px, 4vw, 56px); line-height: 1.2; margin: 10px 0; }
+header p, aside p { margin: .6em 0; max-width: 56ch; }
+.reader { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .33fr); border-block: 1px solid #cecec2; padding: 24px 0; gap: clamp(20px, 4vw, 56px); align-items: start; }
+figure { margin: 0; min-width: 0; padding: 14px; background: white; border: 1px solid #dddcd3; }
+#paper { margin: auto; width: 100%; overflow: hidden; position: relative; }
+#figure-image { display: block; width: 100%; height: auto; }
+#paper.zoom { max-width: 650px; }
+#paper.zoom img { max-width: none; position: absolute; }
+#regions { position: absolute; inset: 0; }
+#regions button { position: absolute; border: 0; background: transparent; cursor: zoom-in; }
+#regions button:hover, #regions button:focus-visible { outline: 2px solid #42553d; outline-offset: -2px; background: #46643b10; }
+figcaption, footer { font-size: .82rem; color: #555a52; }
+figcaption { margin-top: 14px; }
+h2 { margin: 24px 0 8px; font-size: 1.22rem; }
+aside label { display: block; font-weight: 650; margin-bottom: 6px; }
+select, #reset { font: inherit; padding: 8px 12px; border: 1px solid #979e8e; border-radius: 4px; }
+select { width: 100%; color: inherit; background: white; }
+#reset { margin: 14px 0 0; background: #344c39; color: white; cursor: pointer; }
+.original { display: block; width: fit-content; margin-top: 18px; }
+:focus-visible { outline: 3px solid #1e68b8; outline-offset: 3px; }
+footer { margin: 16px 0 40px; }
+[hidden] { display: none !important; }
+@media (max-width: 740px) {
+  .reader { grid-template-columns: 1fr; gap: 12px; padding-block: 16px; }
+  figure { padding: 8px; }
+  h2 { margin-top: 12px; }
+}
