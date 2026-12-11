@@ -35,3 +35,14 @@
 python3 tools/audit_catalog.py
 python3 tools/check_gallery.py http://127.0.0.1:8765/
 ```
+
+## 公开部署
+
+|阶段|审阅入口|
+|---|---|
+|核对上一部署与选材范围|[631526a](https://github.com/zxd20107/design-kit/commit/631526a)|
+|论文图、原文件、缩略图及署名|[8ea559e](https://github.com/zxd20107/design-kit/commit/8ea559e)|
+|对照页、馆藏入口及回归脚本|[d6b4347](https://github.com/zxd20107/design-kit/commit/d6b4347)|
+|Pages 与在线验证|[构建 48732720263](https://github.com/zxd20107/design-kit/actions/runs/48732720263) 成功，Pages API 报告 d6b4347 已发布。与 v0.8 相比，22 个改动的 docs/ 文件从公开站点读取均为 HTTP 200，逐字节匹配该提交。在线运行同一回归脚本，桌面及窄屏均通过。|
+
+[在线论文图版](https://zxd20107.github.io/design-kit/journal-figures.html) · [七个馆藏条目](https://zxd20107.github.io/design-kit/#batch-v09) · [完整站点差异](https://github.com/zxd20107/design-kit/compare/109162a...d6b4347)
