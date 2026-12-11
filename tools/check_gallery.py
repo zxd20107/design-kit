@@ -7,10 +7,11 @@ from playwright.sync_api import expect, sync_playwright
 
 
 def check(page, base):
-    index = page.request.get(urljoin(base, "catalog.json"))
+    with page.expect_response(urljoin(base, "catalog.json")) as loaded:
+        page.goto(urljoin(base, "#batch-v08"), wait_until="domcontentloaded")
+    index = loaded.value
     assert index.ok, index.status
     total = len(index.json()["records"])
-    page.goto(urljoin(base, "#batch-v08"), wait_until="domcontentloaded")
     expect(page.locator("#count")).to_have_text(f"4 个匹配 / {total} 个条目")
     cards = page.locator(".card")
     for preview in cards.locator(".preview img").all():

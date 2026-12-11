@@ -31,3 +31,15 @@ python3 tools/check_gallery.py http://127.0.0.1:8765/
 ```
 
 另以 R5-OWID-1 模拟图片请求失败。卡片和放大预览均标为“原图加载失败 · 结构示意”，退出并切回本批后四张卡图成功解码。网络探测记录的 403 与该受控降级测试分别留证。
+
+## 公开发布复核
+
+|审阅阶段|可复核的证据|
+|---|---|
+|恢复历史与核查资源|[de56a39](https://github.com/zxd20107/design-kit/commit/de56a397dab0f40ca7e14e7f902c2329512aeacd) 固定部署基线与逐 URL 结果|
+|图像、权利与原站操作|[eaf92c7](https://github.com/zxd20107/design-kit/commit/eaf92c7) 加入三个原图和两帧实截，保持既有 ID|
+|画廊与原图阅读器|[7020fbe](https://github.com/zxd20107/design-kit/commit/7020fbe9897b9438f3f04e6b14bc46bc8f2bbcd1) 增加选区阅读、实截切换、缩略图及回归检查|
+|Pages|[运行 48728116873](https://github.com/zxd20107/design-kit/actions/runs/48728116873) 中 build、deploy 成功，Pages API 的构建 SHA 为 7020fbe。逐一请求与 67afa79 相比有变化的 17 个 docs 文件，均返回 200，响应字节与 Git 对象一致|
+|线上交互|从公开网址重复运行桌面和窄屏回归，两种视口均通过。首次运行中，测试工具的独立 HTTP 客户端无法连接；改为读取页面在浏览器中实际获得的 catalog.json 后通过。该修订仅涉及验收脚本|
+
+[浏览本轮作品](https://zxd20107.github.io/design-kit/#batch-v08) · [直接操作原图阅读器](https://zxd20107.github.io/design-kit/figure-study.html) · [查阅从上一部署开始的改动](https://github.com/zxd20107/design-kit/compare/67afa79...7020fbe)
