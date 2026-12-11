@@ -1,0 +1,60 @@
+Journal figure credits and sources
+Original files are unmodified. The WebP previews are resized and recompressed. The reader can display a labeled detail from each original.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+License text shipped with this site: ../plos-fcd/CC-BY-4.0.txt
+
+Nature | Fig. 2 | Community estimate of global glacier mass changes from 2000 to 2023
+The GlaMBIE Team
+Online publication: 2025-02-19. https://doi.org/10.1038/s41586-024-08545-z
+Figure and caption: https://www.nature.com/articles/s41586-024-08545-z/figures/2
+Archived file: glacier-fig2.png
+Image source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08545-z/MediaObjects/41586_2024_8545_Fig2_HTML.png
+Publisher version. © The Author(s) 2025.
+
+Science | Fig. 4 | Mortality risk from United States coal electricity generation
+Lucas Henneman, Christine Choirat, Irene Dedoussi, Francesca Dominici, Jessica Roberts, Corwin Zigler
+Online publication: 2023-11-23. https://doi.org/10.1126/science.adf4915
+Figure and caption: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870829/#F4
+Archived file: coal-fig4.jpg
+Image source: https://pmc-oa-opendata.s3.amazonaws.com/PMC10870829.1/nihms-1963859-f0004.jpg
+Author Accepted Manuscript distributed by PubMed Central. License applies to this manuscript version. No claim to original US Government works.
+
+Nature | Fig. 1 | Community estimate of global glacier mass changes from 2000 to 2023
+The GlaMBIE Team
+Online publication: 2025-02-19. https://doi.org/10.1038/s41586-024-08545-z
+Figure and caption: https://www.nature.com/articles/s41586-024-08545-z/figures/1
+Archived file: glacier-fig1.png
+Image source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08545-z/MediaObjects/41586_2024_8545_Fig1_HTML.png
+Publisher version. © The Author(s) 2025.
+
+Science | Fig. 6 | Lifelong behavioral screen reveals an architecture of vertebrate aging
+Claire N. Bedbrook, Ravi D. Nath, Libby Zhang, Scott W. Linderman, Anne Brunet, Karl Deisseroth
+Online publication: 2026-03-12. https://doi.org/10.1126/science.aea9795
+Figure and caption: https://pmc.ncbi.nlm.nih.gov/articles/PMC13165398/#F6
+Archived file: aging-fig6.jpg
+Image source: https://pmc-oa-opendata.s3.amazonaws.com/PMC13165398.1/nihms-2164217-f0007.jpg
+Author Accepted Manuscript distributed by PubMed Central. License applies to this manuscript version. No claim to original US Government works.
+
+Nature | Fig. 2 | Probabilistic weather forecasting with machine learning
+Ilan Price, Alvaro Sanchez-Gonzalez, Ferran Alet, Tom R. Andersson, Andrew El-Kadi, Dominic Masters, Timo Ewalds, Jacklynn Stott, Shakir Mohamed, Peter Battaglia, Remi Lam, Matthew Willson
+Online publication: 2024-12-04. https://doi.org/10.1038/s41586-024-08252-9
+Figure and caption: https://www.nature.com/articles/s41586-024-08252-9/figures/2
+Archived file: gen-fig2.png
+Image source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08252-9/MediaObjects/41586_2024_8252_Fig2_HTML.png
+Publisher version. © The Author(s) 2024.
+
+Science | Fig. 2 | Mortality risk from United States coal electricity generation
+Lucas Henneman, Christine Choirat, Irene Dedoussi, Francesca Dominici, Jessica Roberts, Corwin Zigler
+Online publication: 2023-11-23. https://doi.org/10.1126/science.adf4915
+Figure and caption: https://pmc.ncbi.nlm.nih.gov/articles/PMC10870829/#F2
+Archived file: coal-fig2.jpg
+Image source: https://pmc-oa-opendata.s3.amazonaws.com/PMC10870829.1/nihms-1963859-f0002.jpg
+Author Accepted Manuscript distributed by PubMed Central. License applies to this manuscript version. No claim to original US Government works.
+
+Nature | Fig. 1 | Probabilistic weather forecasting with machine learning
+Ilan Price, Alvaro Sanchez-Gonzalez, Ferran Alet, Tom R. Andersson, Andrew El-Kadi, Dominic Masters, Timo Ewalds, Jacklynn Stott, Shakir Mohamed, Peter Battaglia, Remi Lam, Matthew Willson
+Online publication: 2024-12-04. https://doi.org/10.1038/s41586-024-08252-9
+Figure and caption: https://www.nature.com/articles/s41586-024-08252-9/figures/1
+Archived file: gen-fig1.png
+Image source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08252-9/MediaObjects/41586_2024_8252_Fig1_HTML.png
+Publisher version. © The Author(s) 2024.

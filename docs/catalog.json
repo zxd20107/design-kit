@@ -1,20 +1,363 @@
 {
-  "version": "0.8-research",
+  "version": "0.9-research",
   "date": "2026-12-11",
   "selection_policy": "当代优先；历史与基础资料单独保留；预览证据与交互体验区分；同项目示例和示意图不伪装成原站精确截图。",
   "summary": {
-    "total": 131,
-    "added": 3,
-    "localArchived": 3,
+    "total": 138,
+    "added": 7,
+    "localArchived": 7,
     "upstreamNew": 0,
-    "modern": 94,
+    "modern": 101,
     "oldCount": 37,
-    "withOriginal": 106,
+    "withOriginal": 113,
     "schematic": 25,
-    "localTotal": 44,
+    "localTotal": 51,
     "candidates": 28
   },
   "records": [
+    {
+      "id": "R9-GLACIER-2",
+      "category": "science",
+      "title": "冰川年变化与累计损失怎样共用时间轴",
+      "creator": "The GlaMBIE Team",
+      "url": "https://www.nature.com/articles/s41586-024-08545-z/figures/2",
+      "kind": "reference",
+      "learn": "大图在上，19 个地区小图在下。黑线读左轴的累计变化，红蓝柱读右轴的年度变化；黑线的灰带与柱上的误差线各自对应不同估计。",
+      "style": "双轴与地区小多图",
+      "collection": "modern",
+      "era": "Nature · 2025-02-19 在线发表 · Fig. 2 · 出版社正式版",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08545-z/MediaObjects/41586_2024_8545_Fig2_HTML.png",
+      "source_sha256": "13afdb71edf221cfbb3a9dcb8370cae96125559c7a6eddf22aff949c01013996",
+      "attribution_url": "https://doi.org/10.1038/s41586-024-08545-z",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "The GlaMBIE Team · Nature Fig. 2 · 出版社正式版。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/glacier-fig2.png",
+        "thumbnail": "media/journal-figures/glacier-fig2-preview.webp"
+      },
+      "publication": {
+        "journal": "Nature",
+        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "doi": "10.1038/s41586-024-08545-z",
+        "online_date": "2025-02-19",
+        "figure": 2,
+        "version": "出版社正式版"
+      },
+      "reading": {
+        "limit": "各地区左轴的量程不同。比较黑线前要重新读刻度，右轴才是统一的年度变化尺度。",
+        "detail": "全球总图的双轴",
+        "crop": [
+          0.115,
+          0,
+          0.74,
+          0.277
+        ],
+        "width": 2015,
+        "height": 2656
+      }
+    },
+    {
+      "id": "R9-COAL-4",
+      "category": "science",
+      "title": "在区域趋势中突出两条轨迹",
+      "creator": "Lucas Henneman 等",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870829/#F4",
+      "kind": "reference",
+      "learn": "七个分面用细灰线保留其他设施的背景，以蓝、绿两条线和贴线名称突出各区重点设施，星号和圆点沿时间轴标记事件。",
+      "style": "背景轨迹、直接标注、事件符号",
+      "collection": "modern",
+      "era": "Science · 2023-11-23 在线发表 · Fig. 4 · 作者接收稿（AAM）",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10870829.1/nihms-1963859-f0004.jpg",
+      "source_sha256": "0fdde18dd3ea80ca31cb8541cdda050fc5abccfcbe9d2d4a6ed588cd907c63d4",
+      "attribution_url": "https://doi.org/10.1126/science.adf4915",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "Lucas Henneman 等 · Science Fig. 4 · 作者接收稿（AAM）。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/coal-fig4.jpg",
+        "thumbnail": "media/journal-figures/coal-fig4-preview.webp"
+      },
+      "publication": {
+        "journal": "Science",
+        "article_title": "Mortality risk from United States coal electricity generation",
+        "doi": "10.1126/science.adf4915",
+        "online_date": "2023-11-23",
+        "figure": 4,
+        "version": "作者接收稿（AAM）"
+      },
+      "reading": {
+        "limit": "颜色表示每个区域内部选出的设施。跨区比较时要读各自的名称，事件和趋势同时出现也不能单凭图形推断因果。",
+        "detail": "Mid-Atlantic 分面",
+        "crop": [
+          0,
+          0,
+          0.26,
+          0.49
+        ],
+        "width": 786,
+        "height": 254
+      }
+    },
+    {
+      "id": "R9-GLACIER-1",
+      "category": "science",
+      "title": "用地图编号串起地区、份额和年份",
+      "creator": "The GlaMBIE Team",
+      "url": "https://www.nature.com/articles/s41586-024-08545-z/figures/1",
+      "kind": "reference",
+      "learn": "灰底地图标出区域编号，周边的圆面积表示基期质量，红扇区表示损失比例；下方色带沿时间排列，右下角给出圆面积图例。",
+      "style": "地图、比例符号、时间色带",
+      "collection": "modern",
+      "era": "Nature · 2025-02-19 在线发表 · Fig. 1 · 出版社正式版",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08545-z/MediaObjects/41586_2024_8545_Fig1_HTML.png",
+      "source_sha256": "ba537b118f26e57c8a54c907afeef92d21608e1aafd3bfac2237f2cc508bb7f0",
+      "attribution_url": "https://doi.org/10.1038/s41586-024-08545-z",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "The GlaMBIE Team · Nature Fig. 1 · 出版社正式版。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/glacier-fig1.png",
+        "thumbnail": "media/journal-figures/glacier-fig1-preview.webp"
+      },
+      "publication": {
+        "journal": "Nature",
+        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "doi": "10.1038/s41586-024-08545-z",
+        "online_date": "2025-02-19",
+        "figure": 1,
+        "version": "出版社正式版"
+      },
+      "reading": {
+        "limit": "圆的面积、扇区的角度与色带使用不同的量纲，小圆上的文字需要放大阅读。",
+        "detail": "面积和扇区的图例",
+        "crop": [
+          0.79,
+          0.785,
+          0.21,
+          0.215
+        ],
+        "width": 2168,
+        "height": 1488
+      }
+    },
+    {
+      "id": "R9-AGING-6",
+      "category": "science",
+      "title": "让热图和变化点沿同一日龄对齐",
+      "creator": "Claire N. Bedbrook 等",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165398/#F6",
+      "kind": "reference",
+      "learn": "沿 B、C、D 三个面板横读，粉色虚线把行为热图、距离曲线与距离矩阵中的同一天串在一起。E 再并排给出四个个体。",
+      "style": "共用年龄轴、变化点、个体对照",
+      "collection": "modern",
+      "era": "Science · 2026-03-12 在线发表 · Fig. 6 · 作者接收稿（AAM）",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13165398.1/nihms-2164217-f0007.jpg",
+      "source_sha256": "f32455d864b3ffcf26345e38e1d39a405908482cf4fa6b2697dbd2f1764891bd",
+      "attribution_url": "https://doi.org/10.1126/science.aea9795",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "Claire N. Bedbrook 等 · Science Fig. 6 · 作者接收稿（AAM）。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/aging-fig6.jpg",
+        "thumbnail": "media/journal-figures/aging-fig6-preview.webp"
+      },
+      "publication": {
+        "journal": "Science",
+        "article_title": "Lifelong behavioral screen reveals an architecture of vertebrate aging",
+        "doi": "10.1126/science.aea9795",
+        "online_date": "2026-03-12",
+        "figure": 6,
+        "version": "作者接收稿（AAM）"
+      },
+      "reading": {
+        "limit": "B–D 对应同一个体。E 中每个个体有自己的寿命范围，不能把相同横向位置当成相同年龄。",
+        "detail": "C 与 D 的变化点",
+        "crop": [
+          0.554,
+          0,
+          0.446,
+          0.258
+        ],
+        "width": 1815,
+        "height": 2010
+      }
+    },
+    {
+      "id": "R9-GEN-2",
+      "category": "science",
+      "title": "把预报的分散程度画成路径束",
+      "creator": "Ilan Price 等",
+      "url": "https://www.nature.com/articles/s41586-024-08252-9/figures/2",
+      "kind": "reference",
+      "learn": "最下排 n–q 给出同一次台风预报，四幅地图按提前时间排列。蓝色路径束逐步收窄，红线给出 ERA5 轨迹，与上方湿度场的色标分开。",
+      "style": "轨迹叠加、同域连续地图",
+      "collection": "modern",
+      "era": "Nature · 2024-12-04 在线发表 · Fig. 2 · 出版社正式版",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08252-9/MediaObjects/41586_2024_8252_Fig2_HTML.png",
+      "source_sha256": "8d58cab613622e19a3a66f5110ce9c539168c4376e8319363d31d2d2fed813b1",
+      "attribution_url": "https://doi.org/10.1038/s41586-024-08252-9",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "Ilan Price 等 · Nature Fig. 2 · 出版社正式版。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/gen-fig2.png",
+        "thumbnail": "media/journal-figures/gen-fig2-preview.webp"
+      },
+      "publication": {
+        "journal": "Nature",
+        "article_title": "Probabilistic weather forecasting with machine learning",
+        "doi": "10.1038/s41586-024-08252-9",
+        "online_date": "2024-12-04",
+        "figure": 2,
+        "version": "出版社正式版"
+      },
+      "reading": {
+        "limit": "线束展示预报样本的分散程度。它没有为蓝色区域定义统一覆盖概率。",
+        "detail": "提前七天的路径束",
+        "crop": [
+          0,
+          0.58,
+          0.246,
+          0.396
+        ],
+        "width": 2165,
+        "height": 1578
+      }
+    },
+    {
+      "id": "R9-COAL-2",
+      "category": "science",
+      "title": "不用颜色也能分辨三种估计",
+      "creator": "Lucas Henneman 等",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870829/#F2",
+      "kind": "reference",
+      "learn": "水平、斜向和竖向纹理把三种风险估计区分开，即使轮廓交叠仍可追踪；右端的灰底标出使用基线假设的年份。",
+      "style": "黑白纹理、区间、假设时段",
+      "collection": "modern",
+      "era": "Science · 2023-11-23 在线发表 · Fig. 2 · 作者接收稿（AAM）",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10870829.1/nihms-1963859-f0002.jpg",
+      "source_sha256": "fc81b10a78a07d2913f4f4202cd2f581c99455b8d5eaf0bbc82c81afde58679f",
+      "attribution_url": "https://doi.org/10.1126/science.adf4915",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "Lucas Henneman 等 · Science Fig. 2 · 作者接收稿（AAM）。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/coal-fig2.jpg",
+        "thumbnail": "media/journal-figures/coal-fig2-preview.webp"
+      },
+      "publication": {
+        "journal": "Science",
+        "article_title": "Mortality risk from United States coal electricity generation",
+        "doi": "10.1126/science.adf4915",
+        "online_date": "2023-11-23",
+        "figure": 2,
+        "version": "作者接收稿（AAM）"
+      },
+      "reading": {
+        "limit": "只有本研究横纹带在图注中明确给出 95% 置信区间。灰色背景另有时间含义，排版缩得太小时纹理会挤在一起。",
+        "detail": "估计带交叠处",
+        "crop": [
+          0.06,
+          0.21,
+          0.43,
+          0.64
+        ],
+        "width": 700,
+        "height": 342
+      }
+    },
+    {
+      "id": "R9-GEN-1",
+      "category": "science",
+      "title": "区分一步内的迭代与跨步的推进",
+      "creator": "Ilan Price 等",
+      "url": "https://www.nature.com/articles/s41586-024-08252-9/figures/1",
+      "kind": "reference",
+      "learn": "竖向依次排列地球状态和绿色处理框，浅蓝底圈出一步；底部横向时间箭头连接多步预报。每列重用同一组符号。",
+      "style": "正交流程、重复单元、区域底色",
+      "collection": "modern",
+      "era": "Nature · 2024-12-04 在线发表 · Fig. 1 · 出版社正式版",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.9",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08252-9/MediaObjects/41586_2024_8252_Fig1_HTML.png",
+      "source_sha256": "214ec8664030b582199922b4000b3b0cc32de9d7d56ebf64ffc54b892f269c98",
+      "attribution_url": "https://doi.org/10.1038/s41586-024-08252-9",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "Ilan Price 等 · Nature Fig. 1 · 出版社正式版。CC BY 4.0。原图字节保留，缩略图等比缩小。",
+      "notice": "media/journal-figures/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/journal-figures/gen-fig1.png",
+        "thumbnail": "media/journal-figures/gen-fig1-preview.webp"
+      },
+      "publication": {
+        "journal": "Nature",
+        "article_title": "Probabilistic weather forecasting with machine learning",
+        "doi": "10.1038/s41586-024-08252-9",
+        "online_date": "2024-12-04",
+        "figure": 1,
+        "version": "出版社正式版"
+      },
+      "reading": {
+        "limit": "图中的省略号跳过了重复步骤；示意图适合讲过程，预测效果需要另看结果图。",
+        "detail": "单步内的反复更新",
+        "crop": [
+          0.09,
+          0,
+          0.38,
+          0.49
+        ],
+        "width": 743,
+        "height": 1147
+      }
+    },
     {
       "id": "R8-PLOS-method",
       "category": "science",
