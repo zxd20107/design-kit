@@ -1,0 +1,8 @@
+Anagh Pathak and Demian Battaglia (2026)
+Arousal-driven critical roaming reproduces human functional connectivity dynamics
+PLOS Biology. https://doi.org/10.1371/journal.pbio.3003916
+Figures 1 and 2 © 2026 Pathak, Battaglia. Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+figure-1.png and figure-2.png are the unmodified large PNGs served by the journal.
+figure-2-thumb.webp is an aspect-preserving, resized and recompressed thumbnail of Fig 2.
+The reader displays labeled regions of Fig 2 without editing the archived original.

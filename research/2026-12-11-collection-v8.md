@@ -1,0 +1,18 @@
+# v0.8 采集账 · 阅读论文面板、中文词界与树表层级
+
+起点为 [67afa79 的审计](BASELINE-v07.md)。本批收录 3 件原作，给 1 条既有记录补实操。选取三种读者需要做比较的任务，分别检查实际发表的论文、排版规范中的图例和可操作的官方收件箱。读图结论只针对所列作品。
+
+|稳定 ID|发现、筛选与看图结果|来源与使用边界|
+|---|---|---|
+|R8-PLOS-method|承接 [v0.6 候选](2026-12-10-collection-v6.md) 和 [v0.7 的图像缺口](2026-12-11-collection-v7.md)。从期刊 JATS 取得作者、图注、日期和许可，此次实际解码 large PNG，2457 × 1680。上半用虚线分开 A 与 B，下半 C 横向贯通；图例和公式在缩略时难读。|Pathak、Battaglia，2026-09-01。原文第一幅为方法概览。图注未列独立第三方署名或例外，保留原刊原图、作者及 CC BY 4.0 声明。[Fig 1](https://doi.org/10.1371/journal.pbio.3003916.g001)|
+|R8-PLOS-heatmaps|沿同一论文跟到实际结果图，2325 × 1468。A–D 共用坐标但有独立色标；后两行按列对齐，横轴变化。选入用来读数和比较。把图 1、图 2 归到同一作者来源。|同文 Fig 2；图注及文章权利声明同上。保留 PNG 原字节，另生成等比缩略 WebP 供首页使用。原始分辨率和色标对读数重要。[Fig 2](https://doi.org/10.1371/journal.pbio.3003916.g002) · [期刊 XML](https://journals.plos.org/plosbiology/article/file?type=manuscript&id=10.1371/journal.pbio.3003916)|
+|R8-CLREQ-segmentation|中文排版需求文档中的实际例图。七字排在一行，A、B 括线与竖向字格对齐。绿色与蓝色以外另有字母和不同的分组边界。SVG 520 × 240，已渲染检查。|图 10，W3C 中文排版需求任务组，未改动；工作草案和单图设计年份分开记录。规范图例用途明确，中文杂志版面及实际演示稿仍待补。[发布页](https://www.w3.org/TR/clreq/#fig-segmentation-ambiguity) · [固定源码](https://github.com/w3c/clreq/blob/7408e8568e94f755b0930a1491e91bea6a1fdeb7/images/segmentation-ambiguity.svg) · [上游许可](https://github.com/w3c/clreq/blob/7408e8568e94f755b0930a1491e91bea6a1fdeb7/LICENCE.md)|
+|R3-UI-08（更新）|原索引只指向树表模式页，卡片用示意。保留稳定 ID，跟入官方示例，使用桌面 Chromium 156 的默认导航模式。聚焦父行，← 折叠到 1 行，→ 恢复到 4 行，↓ 移到首条回复，← 回到父行。断言了 aria-expanded、可见行数和实际焦点。|收录折叠及展开两张实截，只保留主题和摘要列。键盘范围限定为这一任务。触屏、读屏软件及其他导航模式待测。[官方收件箱](https://www.w3.org/WAI/ARIA/apg/patterns/treegrid/examples/treegrid-1/) · [W3C 许可与改动说明](../docs/media/w3c/NOTICE.txt)|
+
+**文件证据。** 三张入库原图归档于 docs/media/plos-fcd/ 和 docs/media/w3c/。期刊不提供 Git blob；索引记录实际下载字节的 SHA-256，W3C SVG 则对照官方 Git blob。两张实截分别记录采集文件的 SHA-256，浏览器与屏幕条件变化可能改变像素。原文作者、许可、出处与缩略图修改说明随图保存。[论文署名](../docs/media/plos-fcd/NOTICE.txt) · [CC BY 4.0 全文](../docs/media/plos-fcd/CC-BY-4.0.txt)
+
+**取舍。** Fig 1 讲方法，Fig 2 讲结果，各回答不同的问题。同文其余图暂缓，以免继续加重单一作者的比重。Zhao 等人的候选仍需核图内第三方元素；未计入馆藏。CLREQ 以一个短句定位排版边界，本轮不再重复收录同一套字例。旧候选 JSON 的 28 条仍是 v0.5 的历史清单。
+
+**计数。** 从 128 到 131 条，原有 128 个 ID 和相对顺序均保留；其中 127 条字段未变。当代 94、非示意 106、本地上游原图 44、显示来源 56。106 包含 2 张相关图、1 条浏览器实截预览；本地上游原图计数不含实截、首页缩略图和示意。原站 demo 共 47 条，本批把有具体任务证据的条目由 0 增至 1。
+
+复核时运行 python3 tools/audit_catalog.py。重新取 source_file 的两个期刊 PNG 计算 SHA-256；W3C 图使用 git hash-object 并与 upstream_blob 比对。操作记录中的 steps 和两帧路径保存在同一资源 ID 下，便于用原站复现。

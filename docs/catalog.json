@@ -1,20 +1,106 @@
 {
-  "version": "0.7-research",
+  "version": "0.8-research",
   "date": "2026-12-11",
   "selection_policy": "当代优先；历史与基础资料单独保留；预览证据与交互体验区分；同项目示例和示意图不伪装成原站精确截图。",
   "summary": {
-    "total": 128,
-    "added": 5,
-    "localArchived": 2,
-    "upstreamNew": 3,
-    "modern": 92,
-    "oldCount": 36,
-    "withOriginal": 102,
-    "schematic": 26,
-    "localTotal": 41,
+    "total": 131,
+    "added": 3,
+    "localArchived": 3,
+    "upstreamNew": 0,
+    "modern": 94,
+    "oldCount": 37,
+    "withOriginal": 106,
+    "schematic": 25,
+    "localTotal": 44,
     "candidates": 28
   },
   "records": [
+    {
+      "id": "R8-PLOS-method",
+      "category": "science",
+      "title": "两种模型怎样汇入同一条分析流程",
+      "creator": "Anagh Pathak / Demian Battaglia",
+      "url": "https://doi.org/10.1371/journal.pbio.3003916.g001",
+      "kind": "reference",
+      "learn": "上半部 A、B 共用公式和矩阵符号；竖向点线分开固定与变化的条件。底部 C 横贯全宽收束到一条流程。投影时要另给公式和矩阵足够空间。",
+      "style": "并列机制、跨栏流程、重复符号",
+      "collection": "modern",
+      "era": "发表于 2026-09-01 · PLOS Biology",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.8",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3003916.g001",
+      "source_sha256": "67707e75376428d8b3fb815381519ef379b20eed2762c1e0bee73a180d59a7df",
+      "attribution_url": "https://doi.org/10.1371/journal.pbio.3003916",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "© 2026 Pathak、Battaglia。PLOS Biology 原刊 Fig 1，CC BY 4.0。归档 PNG 保持原始字节。",
+      "notice": "media/plos-fcd/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/plos-fcd/figure-1.png"
+      }
+    },
+    {
+      "id": "R8-PLOS-heatmaps",
+      "category": "science",
+      "title": "十二幅热图怎样共用一套读法",
+      "creator": "Anagh Pathak / Demian Battaglia",
+      "url": "https://doi.org/10.1371/journal.pbio.3003916.g002",
+      "kind": "reference",
+      "learn": "A–D 固定横纵轴，更换测量指标；各图右侧有自己的色标。E–H 与 I–L 按列对应，横轴从 G 换成 σ。跨面板比较数值前，先回到该图的色标。",
+      "style": "三行四列、小多图、独立色标",
+      "collection": "modern",
+      "era": "发表于 2026-09-01 · PLOS Biology",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.8",
+      "source_class": "published-research-figure",
+      "interaction_verified": false,
+      "source_file": "https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.3003916.g002",
+      "source_sha256": "07134c09e31fd69f9a5efe9c04d8936769fe7ce3c966c34d4b04cad25e00b4a4",
+      "attribution_url": "https://doi.org/10.1371/journal.pbio.3003916",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "© 2026 Pathak、Battaglia。PLOS Biology 原刊 Fig 2，CC BY 4.0。归档 PNG 保持原始字节。",
+      "notice": "media/plos-fcd/NOTICE.txt",
+      "rights_status": "asset-licensed-archived",
+      "preview": {
+        "type": "local-file",
+        "url": "media/plos-fcd/figure-2.png"
+      }
+    },
+    {
+      "id": "R8-CLREQ-segmentation",
+      "category": "graphic",
+      "title": "同一句中文，两种词界",
+      "creator": "W3C 中文排版需求任务组",
+      "url": "https://www.w3.org/TR/clreq/#fig-segmentation-ambiguity",
+      "kind": "reference",
+      "learn": "七个字只排一次。绿色 A、蓝色 B 两排括线在同一网格下标出两种切法；读者可沿竖虚线对齐字位。适合比较边界，连续正文仍需语境。",
+      "style": "中文字格、对照标记、行间注释",
+      "collection": "foundation",
+      "era": "核对源码版本 2026-12-10；单图初版日期未核实",
+      "review": "source-image-visually-reviewed",
+      "checked_on": "2026-12-11",
+      "batch": "v0.8",
+      "source_class": "published-typesetting-example",
+      "interaction_verified": false,
+      "source_repo": "w3c/clreq",
+      "source_ref": "7408e8568e94f755b0930a1491e91bea6a1fdeb7",
+      "source_path": "images/segmentation-ambiguity.svg",
+      "source_file": "https://github.com/w3c/clreq/blob/7408e8568e94f755b0930a1491e91bea6a1fdeb7/images/segmentation-ambiguity.svg",
+      "upstream_blob": "020f76ae72066d45a3775f592765817ed2815f3f",
+      "license_url": "https://www.w3.org/copyright/software-license-2023/",
+      "rights": "© 2026 World Wide Web Consortium。按 W3C Software and Document License 归档原始 SVG，字形随设备字体变化。",
+      "rights_status": "asset-licensed-archived",
+      "notice": "media/w3c/NOTICE.txt",
+      "preview": {
+        "type": "local-file",
+        "url": "media/w3c/segmentation-ambiguity.svg"
+      }
+    },
     {
       "id": "R7-PENPOT-boards",
       "category": "experience",
@@ -2904,17 +2990,44 @@
       "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treegrid/",
       "kind": "demo",
       "file": null,
-      "learn": "展开折叠、焦点与多列数据。",
-      "rights": "仅链接",
+      "learn": "父行有焦点时用左右键收合，向下进入回复，向左返回父行。缩进、展开符号与焦点框同时提示当前层级。操作验于官方收件箱示例的默认键盘模式。",
+      "rights": "© 2026 World Wide Web Consortium。两帧为本站操作官方 APG 示例时实截，仅裁出主题和摘要两列。",
       "review": "reference-research",
-      "interaction_verified": false,
+      "interaction_verified": true,
       "publication": "owner-review-required",
       "collection": "foundation",
       "style": "交互与信息设计规范",
       "era": "基础参考",
       "preview": {
-        "type": "schematic",
-        "variant": "tree"
+        "type": "capture",
+        "url": "media/w3c/inbox-open.png"
+      },
+      "batch": "v0.8",
+      "checked_on": "2026-12-11",
+      "license_url": "https://www.w3.org/copyright/software-license-2023/",
+      "notice": "media/w3c/NOTICE.txt",
+      "rights_status": "licensed-browser-captures",
+      "operation": {
+        "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treegrid/examples/treegrid-1/",
+        "tested_on": "2026-12-11",
+        "environment": "Chromium 156，桌面，官方示例默认导航模式",
+        "steps": [
+          "父行获得焦点后按 ←，可见数据行由 4 减至 1。",
+          "按 →，恢复父行和三条回复。",
+          "按 ↓ 进入第一条回复，按 ← 将焦点移回父行。"
+        ],
+        "states": [
+          {
+            "label": "折叠父行",
+            "url": "media/w3c/inbox-closed.png",
+            "sha256": "63ed15e67935ea014eea9124f6bf0661e0d6f134c0db30949ccb3c93bb14dd32"
+          },
+          {
+            "label": "展开三条回复",
+            "url": "media/w3c/inbox-open.png",
+            "sha256": "7ba0dfadd9e37785f8f9d48d2c7a771242fcab995b51730b125a33a3908ea595"
+          }
+        ]
       }
     },
     {

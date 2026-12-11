@@ -35,6 +35,16 @@ def main():
                 match = re.search(rb"data:image/png;base64,([a-zA-Z0-9+/=]+)", data)
                 assert match, ident
                 data = base64.b64decode(match[1], validate=True)
+        elif kind == "capture":
+            operation = record["operation"]
+            states = operation["states"]
+            assert record["interaction_verified"] and operation["steps"], ident
+            assert urlsplit(operation["url"]).scheme == "https", ident
+            assert preview["url"] in {state["url"] for state in states}, ident
+            for state in states:
+                captured = (DOCS / state["url"]).read_bytes()
+                assert hashlib.sha256(captured).hexdigest() == state["sha256"], ident
+            continue
         elif kind in {"related", "upstream"}:
             assert urlsplit(preview["url"]).scheme == "https", ident
             continue
@@ -43,8 +53,11 @@ def main():
             continue
         else:
             raise ValueError(f"{ident}: unknown preview type {kind}")
-        blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
-        assert blob == record["upstream_blob"], f"{ident}: unexpected original image bytes"
+        if "source_sha256" in record:
+            assert hashlib.sha256(data).hexdigest() == record["source_sha256"], ident
+        else:
+            blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+            assert blob == record["upstream_blob"], f"{ident}: unexpected original image bytes"
         local[record["creator"]] += 1
     summary = dict(total=len(records), modern=sum(r["collection"] == "modern" for r in records),
                    withOriginal=len(records) - previews["schematic"], schematic=previews["schematic"],
