@@ -43,14 +43,6 @@
         "url": "media/journal-figures/glacier-fig2.png",
         "thumbnail": "media/journal-figures/glacier-fig2-preview.webp"
       },
-      "publication": {
-        "journal": "Nature",
-        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
-        "doi": "10.1038/s41586-024-08545-z",
-        "online_date": "2025-02-19",
-        "figure": 2,
-        "version": "出版社正式版"
-      },
       "reading": {
         "limit": "各地区左轴的量程不同。比较黑线前要重新读刻度，右轴才是统一的年度变化尺度。",
         "detail": "全球总图的双轴",
@@ -62,6 +54,14 @@
         ],
         "width": 2015,
         "height": 2656
+      },
+      "paper": {
+        "journal": "Nature",
+        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "doi": "10.1038/s41586-024-08545-z",
+        "online_date": "2025-02-19",
+        "figure": 2,
+        "version": "出版社正式版"
       }
     },
     {
@@ -92,25 +92,25 @@
         "url": "media/journal-figures/coal-fig4.jpg",
         "thumbnail": "media/journal-figures/coal-fig4-preview.webp"
       },
-      "publication": {
+      "reading": {
+        "limit": "颜色表示每个区域内部选出的设施。跨区比较时要读各自的名称，事件和趋势同时出现也不能单凭图形推断因果。",
+        "detail": "左列两区的趋势与刻度",
+        "crop": [
+          0,
+          0,
+          0.285,
+          1
+        ],
+        "width": 786,
+        "height": 254
+      },
+      "paper": {
         "journal": "Science",
         "article_title": "Mortality risk from United States coal electricity generation",
         "doi": "10.1126/science.adf4915",
         "online_date": "2023-11-23",
         "figure": 4,
         "version": "作者接收稿（AAM）"
-      },
-      "reading": {
-        "limit": "颜色表示每个区域内部选出的设施。跨区比较时要读各自的名称，事件和趋势同时出现也不能单凭图形推断因果。",
-        "detail": "Mid-Atlantic 分面",
-        "crop": [
-          0,
-          0,
-          0.26,
-          0.49
-        ],
-        "width": 786,
-        "height": 254
       }
     },
     {
@@ -141,14 +141,6 @@
         "url": "media/journal-figures/glacier-fig1.png",
         "thumbnail": "media/journal-figures/glacier-fig1-preview.webp"
       },
-      "publication": {
-        "journal": "Nature",
-        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
-        "doi": "10.1038/s41586-024-08545-z",
-        "online_date": "2025-02-19",
-        "figure": 1,
-        "version": "出版社正式版"
-      },
       "reading": {
         "limit": "圆的面积、扇区的角度与色带使用不同的量纲，小圆上的文字需要放大阅读。",
         "detail": "面积和扇区的图例",
@@ -160,6 +152,14 @@
         ],
         "width": 2168,
         "height": 1488
+      },
+      "paper": {
+        "journal": "Nature",
+        "article_title": "Community estimate of global glacier mass changes from 2000 to 2023",
+        "doi": "10.1038/s41586-024-08545-z",
+        "online_date": "2025-02-19",
+        "figure": 1,
+        "version": "出版社正式版"
       }
     },
     {
@@ -190,25 +190,25 @@
         "url": "media/journal-figures/aging-fig6.jpg",
         "thumbnail": "media/journal-figures/aging-fig6-preview.webp"
       },
-      "publication": {
+      "reading": {
+        "limit": "B–D 对应同一个体。E 中每个个体有自己的寿命范围，不能把相同横向位置当成相同年龄。",
+        "detail": "C 与 D 的变化点",
+        "crop": [
+          0.541,
+          0,
+          0.459,
+          0.258
+        ],
+        "width": 1815,
+        "height": 2010
+      },
+      "paper": {
         "journal": "Science",
         "article_title": "Lifelong behavioral screen reveals an architecture of vertebrate aging",
         "doi": "10.1126/science.aea9795",
         "online_date": "2026-03-12",
         "figure": 6,
         "version": "作者接收稿（AAM）"
-      },
-      "reading": {
-        "limit": "B–D 对应同一个体。E 中每个个体有自己的寿命范围，不能把相同横向位置当成相同年龄。",
-        "detail": "C 与 D 的变化点",
-        "crop": [
-          0.554,
-          0,
-          0.446,
-          0.258
-        ],
-        "width": 1815,
-        "height": 2010
       }
     },
     {
@@ -239,25 +239,25 @@
         "url": "media/journal-figures/gen-fig2.png",
         "thumbnail": "media/journal-figures/gen-fig2-preview.webp"
       },
-      "publication": {
+      "reading": {
+        "limit": "线束展示预报样本的分散程度。它没有为蓝色区域定义统一覆盖概率。",
+        "detail": "提前七天的路径束",
+        "crop": [
+          0,
+          0.551,
+          0.244,
+          0.404
+        ],
+        "width": 2165,
+        "height": 1578
+      },
+      "paper": {
         "journal": "Nature",
         "article_title": "Probabilistic weather forecasting with machine learning",
         "doi": "10.1038/s41586-024-08252-9",
         "online_date": "2024-12-04",
         "figure": 2,
         "version": "出版社正式版"
-      },
-      "reading": {
-        "limit": "线束展示预报样本的分散程度。它没有为蓝色区域定义统一覆盖概率。",
-        "detail": "提前七天的路径束",
-        "crop": [
-          0,
-          0.58,
-          0.246,
-          0.396
-        ],
-        "width": 2165,
-        "height": 1578
       }
     },
     {
@@ -288,14 +288,6 @@
         "url": "media/journal-figures/coal-fig2.jpg",
         "thumbnail": "media/journal-figures/coal-fig2-preview.webp"
       },
-      "publication": {
-        "journal": "Science",
-        "article_title": "Mortality risk from United States coal electricity generation",
-        "doi": "10.1126/science.adf4915",
-        "online_date": "2023-11-23",
-        "figure": 2,
-        "version": "作者接收稿（AAM）"
-      },
       "reading": {
         "limit": "只有本研究横纹带在图注中明确给出 95% 置信区间。灰色背景另有时间含义，排版缩得太小时纹理会挤在一起。",
         "detail": "估计带交叠处",
@@ -307,6 +299,14 @@
         ],
         "width": 700,
         "height": 342
+      },
+      "paper": {
+        "journal": "Science",
+        "article_title": "Mortality risk from United States coal electricity generation",
+        "doi": "10.1126/science.adf4915",
+        "online_date": "2023-11-23",
+        "figure": 2,
+        "version": "作者接收稿（AAM）"
       }
     },
     {
@@ -337,14 +337,6 @@
         "url": "media/journal-figures/gen-fig1.png",
         "thumbnail": "media/journal-figures/gen-fig1-preview.webp"
       },
-      "publication": {
-        "journal": "Nature",
-        "article_title": "Probabilistic weather forecasting with machine learning",
-        "doi": "10.1038/s41586-024-08252-9",
-        "online_date": "2024-12-04",
-        "figure": 1,
-        "version": "出版社正式版"
-      },
       "reading": {
         "limit": "图中的省略号跳过了重复步骤；示意图适合讲过程，预测效果需要另看结果图。",
         "detail": "单步内的反复更新",
@@ -356,6 +348,14 @@
         ],
         "width": 743,
         "height": 1147
+      },
+      "paper": {
+        "journal": "Nature",
+        "article_title": "Probabilistic weather forecasting with machine learning",
+        "doi": "10.1038/s41586-024-08252-9",
+        "online_date": "2024-12-04",
+        "figure": 1,
+        "version": "出版社正式版"
       }
     },
     {

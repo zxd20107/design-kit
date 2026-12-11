@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nature × Science · 论文原图对照 | Design Kit</title>
+  <link rel="stylesheet" href="journal-figures.css">
+  <script defer src="journal-figures.js"></script>
+</head>
+<body>
+  <nav class="top"><a href="./#batch-v09">← 返回七幅论文图</a><a href="media/journal-figures/NOTICE.txt">图像署名与许可</a></nav>
+  <main>
+    <header><p class="journals" lang="en">Nature <i>×</i> Science</p><h1>论文原图对照</h1>
+      <p>为同一个绘图任务选两幅图。可以只换一栏，或放大局部，检查图例、坐标和标注。</p>
+    </header>
+    <div class="tasks" role="group" aria-label="按读图任务配对" hidden></div>
+    <p id="status" role="status">正在读取论文图版…</p>
+    <section class="spread" aria-label="两刊图版"></section>
+    <noscript>可在<a href="media/journal-figures/NOTICE.txt">来源清单</a>中打开每幅原图。</noscript>
+  </main>
+  <template id="plate">
+    <article>
+      <div class="mast"><strong lang="en"></strong><span class="version"></span></div>
+      <label class="picker"><span>选择图版</span><select></select></label>
+      <figure>
+        <div class="stage"><div class="frame"><img alt="" decoding="async"></div></div>
+        <figcaption><button class="zoom" type="button" aria-pressed="false"></button><a class="original" target="_blank" rel="noopener">打开原尺寸图 ↗</a></figcaption>
+      </figure>
+      <div class="note" aria-live="polite"><h2></h2><p class="observation"></p><p class="boundary"></p></div>
+      <footer><cite lang="en"></cite><p class="credit"></p><a class="caption" target="_blank" rel="noopener">原文图注 ↗</a> · <a class="doi" target="_blank" rel="noopener">论文 DOI ↗</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+    </article>
+  </template>
+</body>
+</html>

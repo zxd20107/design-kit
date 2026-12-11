@@ -7,7 +7,7 @@ const validHttp=url=>{try{return ["http:","https:"].includes(new URL(url).protoc
 const categories={interface:"软件界面",experience:"交互流程",chart:"数据表达",diagram:"架构图",science:"科研绘图",presentation:"演示文档",graphic:"平面设计"};
 const labels={capture:"原站操作实截 · 本站采集",pack:"上游原图 · 本地",upstream:"上游预览",related:"同项目相关图","local-file":"上游原图 · 本地",schematic:"结构示意 · 非原站图"};
 const key="design-kit-ref-v3";let prefs={};try{const v=JSON.parse(localStorage.getItem(key)||"{}");if(v&&typeof v==="object"&&!Array.isArray(v))prefs=v}catch{}
-let all=[],collection=["#batch-v07","#batch-v08"].includes(location.hash)?location.hash.slice(1):"modern",page=1,observer=null;const perPage=24,packCache=new Map();
+let all=[],collection=[...document.querySelectorAll("[data-collection]")].some(tab => "#"+tab.dataset.collection===location.hash)?location.hash.slice(1):"modern",page=1,observer=null;const perPage=24,packCache=new Map();
 const sourceSelect=$("#source"),categorySelect=$("#category"),typeSelect=$("#preview-type"),query=$("#q"),grid=$("#grid"),count=$("#count"),more=$("#more"),dialog=$("#viewer");
 function schematic(v){
 const W=480,H=300,ink="#53657e",lite="#dce4ef",blue="#5d87cf",green="#8aab9d",bg="#f5f7fb";
@@ -57,7 +57,11 @@ function studyLink(r) {
     "R7-PENPOT-boards": ["board-study.html", "体验本站画板原型 →"],
     "R8-PLOS-heatmaps": ["figure-study.html", "进入读图实验 →"]
   };
-  const study = studies[r.id];
+  let study = studies[r.id];
+  if (r.batch === "v0.9" && r.paper) {
+    const params = new URLSearchParams({[r.paper.journal.toLowerCase()]: r.id});
+    study = ["journal-figures.html?" + params, "对照阅读这幅图 →"];
+  }
   if (!study) return null;
   const link = el("a", null, study[1]);
   link.href = study[0];
@@ -126,7 +130,7 @@ if(r.operation){
 }
 const note=evidence(r);if(note)details.append(el("p",null,note));const study=studyLink(r);if(study)actions.prepend(study);body.append(top,title,desc,actions,details);art.append(preview,body);if(observer){preview._load=()=>loadPreview(r,img,tag,true);observer.observe(preview)}else loadPreview(r,img,tag,true);return art}
 function roundRobin(xs){const groups=new Map();for(const r of xs){if(!groups.has(r.creator))groups.set(r.creator,[]);groups.get(r.creator).push(r)}const out=[];while(groups.size){for(const [k,v] of groups){out.push(v.shift());if(!v.length)groups.delete(k)}}return out}
-function visible(){const needle=query.value.trim().toLowerCase(),cat=categorySelect.value,src=sourceSelect.value,type=typeSelect.value;return all.filter(r=>(collection==="all"||collection==="batch-v08"&&r.batch==="v0.8"||collection==="batch-v07"&&r.id.startsWith("R7-")||collection==="demos"&&r.kind==="demo"||collection==="liked"&&prefs[r.id]?.choice==="like"||r.collection===collection)&&(!cat||r.category===cat)&&(!src||r.creator===src)&&(!type||type==="original"&&r.preview.type!=="schematic"||type==="local"&&["pack","local-file"].includes(r.preview.type)||r.preview.type===type)&&(!needle||[r.title,r.creator,r.learn,r.style,r.category,r.id].join(" ").toLowerCase().includes(needle)))}
+function visible(){const needle=query.value.trim().toLowerCase(),cat=categorySelect.value,src=sourceSelect.value,type=typeSelect.value;return all.filter(r=>(collection==="all"||r.batch&&collection==="batch-"+r.batch.replace(".","")||collection==="batch-v07"&&r.id.startsWith("R7-")||collection==="demos"&&r.kind==="demo"||collection==="liked"&&prefs[r.id]?.choice==="like"||r.collection===collection)&&(!cat||r.category===cat)&&(!src||r.creator===src)&&(!type||type==="original"&&r.preview.type!=="schematic"||type==="local"&&["pack","local-file"].includes(r.preview.type)||r.preview.type===type)&&(!needle||[r.title,r.creator,r.learn,r.style,r.category,r.id,r.paper?.journal,r.paper?.article_title,r.paper?.doi].join(" ").toLowerCase().includes(needle)))}
 function render(reset=true){if(reset)page=1;if(observer)observer.disconnect();observer=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){observer.unobserve(e.target);e.target._load?.()}},{rootMargin:"240px"}):null;const rows=roundRobin(visible());grid.replaceChildren();for(const r of rows.slice(0,page*perPage))grid.append(card(r));if(!rows.length)grid.append(el("div","empty","没有匹配的条目。试试其他类别或关键词。"));count.textContent=rows.length+" 个匹配 / "+all.length+" 个条目";more.hidden=rows.length<=page*perPage;more.textContent="继续浏览 · "+Math.max(0,rows.length-page*perPage)+" 个剩余";for(const b of document.querySelectorAll("[data-collection]"))b.setAttribute("aria-pressed",String(b.dataset.collection===collection));prefText()}
 function options(node,values){for(const [value,label] of values){const op=el("option",null,label);op.value=value;node.append(op)}}
 async function init(){try{const res=await fetch("catalog.json",{cache:"no-cache"});if(!res.ok)throw Error("catalog "+res.status);const data=await res.json();all=data.records;if(!Array.isArray(all)||all.some(r=>!r.id||!r.preview||!r.collection))throw Error("invalid catalog");$("#stat-total").textContent=all.length;$("#stat-modern").textContent=all.filter(r=>r.collection==="modern").length;$("#stat-local").textContent=all.filter(r=>["pack","local-file"].includes(r.preview.type)).length;options(categorySelect,Object.entries(categories));options(sourceSelect,[...new Set(all.map(r=>r.creator))].sort().map(x=>[x,x]));function selectCollection(value) {
@@ -151,7 +155,7 @@ window.addEventListener("hashchange", () => {
 });
 $("#batch-link").addEventListener("click", e => {
   e.preventDefault();
-  const tab = document.querySelector('[data-collection="batch-v08"]');
+  const tab = document.querySelector('[data-collection="' + e.currentTarget.hash.slice(1) + '"]');
   tab.click();
   tab.focus();
   document.getElementById("catalog").scrollIntoView({block:"start"});
