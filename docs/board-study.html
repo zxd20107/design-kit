@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>画板之间 · Design Kit 交互研究</title>
+<link rel="stylesheet" href="board-study.css">
+<script defer src="board-study.js"></script>
+</head>
+<body>
+<nav class="top" aria-label="页面导航"><a href="./">← 返回视觉参考</a><a href="#reference">查看 Penpot 原图 ↓</a></nav>
+<main>
+<header><p class="kicker">Design Kit / 交互研究</p><h1>画板之间</h1>
+<p class="lead">为唱片封面上的按钮选择目的地，再以访客身份走一遍。返回编辑时，连线设置会保留。</p></header>
+<section class="workbench" aria-label="画板跳转教学原型">
+<div class="stage">
+<div class="stage-head"><span id="mode">正在编辑</span><span id="board-label">封面画板</span></div>
+<div class="sleeve" id="cover">
+<div class="record" aria-hidden="true"><span></span></div>
+<div class="cover-title"><span>FIELD RECORDINGS</span><h2>潮汐电台</h2><p>Tidal Frequencies</p></div>
+<button id="hotspot" type="button" aria-pressed="false">选择封面热点</button>
+</div>
+<div class="destination" id="tracks" hidden><p class="kicker">Tidal Frequencies</p><h2>曲目表</h2><ol><li>湿地来信 <time>03:16</time></li><li>入夜之前 <time>04:08</time></li><li>退潮之后 <time>02:51</time></li></ol></div>
+<div class="destination liner" id="notes" hidden><p class="kicker">Tidal Frequencies</p><h2>唱片内页</h2><p>在潮线退去之后，沙面留下一串细小的水道。我们沿着这些线条，把岸边的一天录进三段声音。</p><p class="credit">潮汐电台 · 田野录音手记</p></div>
+<button class="back" id="back" type="button" hidden>← 返回封面</button>
+</div>
+<aside aria-label="连线与预览控制">
+<h2>热点连线</h2>
+<p id="instruction">先在左侧选择封面热点，查看它将打开哪张画板。</p>
+<fieldset id="options" disabled><legend>点击热点后打开</legend><label><input type="radio" name="target" value="tracks" checked> 曲目表</label><label><input type="radio" name="target" value="notes"> 唱片内页</label></fieldset>
+<p class="route" id="route">封面 → 曲目表</p>
+<button class="primary" id="run" type="button" disabled>运行预览</button>
+<button class="primary" id="edit" type="button" hidden>返回编辑</button>
+<p class="status" id="status" role="status"></p>
+</aside>
+</section>
+<noscript>启用 JavaScript 可操作本站教学原型。下方提供原项目资料与图像。</noscript>
+<section id="reference" class="source">
+<div><p class="kicker">原始案例 / Penpot</p><h2>对照原图</h2><p>从左图播放按钮出发，沿绿色连线找到第二张画板，再看右侧的目的地和触发方式。上方练习只提取这一段行为；唱片、曲目和画板由本站创作。</p>
+<p><a href="https://help.penpot.app/user-guide/prototyping-testing/prototyping/#prototyping-connection">阅读官方教程 ↗</a> · <a href="https://github.com/penpot/penpot/blob/318f1e0fecb37aa1a1962985e60ce5d75bffab4e/docs/img/prototype/prototype-anatomy.webp">原图与版本 ↗</a></p></div>
+<figure><img loading="lazy" width="970" height="630" alt="Penpot 教程原图。两张音乐画板之间有一条绿色连线，右侧列出交互属性。" src="https://raw.githubusercontent.com/penpot/penpot/318f1e0fecb37aa1a1962985e60ce5d75bffab4e/docs/img/prototype/prototype-anatomy.webp"><figcaption>Penpot 官方教程截图 · R7-PENPOT-boards</figcaption></figure>
+</section>
+</main>
+</body>
+</html>

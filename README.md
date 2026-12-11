@@ -1,16 +1,17 @@
-# Design Kit / Visual & Interaction-first
+# Design Kit
 
-视觉与交互设计研究知识库。以真实设计图像、可操作流程与视觉语言为主体，文字分析辅助 Agent 从实际任务出发选择最小充分的实现方案。
+视觉与交互设计知识库。先看真实作品、体验操作，再按读者、任务和媒介挑选可迁移的设计。
 
-- [在线 Gallery（GitHub Pages）](https://zxd20107.github.io/design-kit/)
-- [Gallery 源文件](docs/index.html) · [机器索引](docs/catalog.json)
-- [交互与设计对照实验室](docs/studies-v0.2.html)
-- [v0.6 研究记录](research/2026-12-10-collection-v6.md) · [v0.5 研究记录](research/2026-12-10-collection-v5.md) · [Agent 入口](AGENTS.md)
+- [打开 Gallery](https://zxd20107.github.io/design-kit/) · [本轮五件原图](https://zxd20107.github.io/design-kit/#batch-v07)
+- [体验画板跳转](https://zxd20107.github.io/design-kit/board-study.html) · [早期设计对照实验室](https://zxd20107.github.io/design-kit/studies-v0.2.html)
+- [机器索引](docs/catalog.json) · [Agent 入口](AGENTS.md) · [本地预览](PAGES.md)
 
-## 当前版本：v0.6（2026-12-10）
+## v0.7 · 2026-12-11
 
-123 条研究条目，89 条当代参考，97 条非示意图预览（含同项目相关图），39 条本地上游图，51 个显示来源。新增 8 条经过直接视觉观察的案例，全部链接原图；原目录保留。旧版或采集日期不明的案例在有明确交互研究价值时单独保留，不作为当代审美标杆。
+128 条研究条目，92 条当代参考，102 条非示意图预览（含 2 条同项目相关图），41 条可在本地读取并校验的上游原图。共有 54 个显示来源。站内原型演示选择热点、修改目的地、访客跳转与回到编辑；其操作范围与上游截图分别标注。个人反馈保存在当前浏览器。
 
-外部预览可能因网络或上游变更失败。素材来源、权利边界、截图与实际体验的区分见目录和研究记录。个人偏好仅存于浏览器、可主动导出，不提交到公开仓库。尚未执行真实业务验证、独立交互评审或审美校准。完整 v0.1/v0.2 知识库的历史迁移仍待确认。
+## 审阅路径
 
-本地预览：通过静态 HTTP 服务打开 `docs/`，新版不支持直接 `file://` 打开。
+1. [基线报告](research/BASELINE-2026-12-11.md)列出历史要求、证据缺口、前一轮 Diff、数量口径、已确认的部署、缺点和待办。
+2. [本轮采集账](research/2026-12-11-collection-v7.md)列出来源版本、逐图观察、授权和候选取舍。旧批次见 [v0.6](research/2026-12-10-collection-v6.md) 与 [v0.5](research/2026-12-10-collection-v5.md)。
+3. 在仓库根目录运行 `python3 tools/audit_catalog.py`，复算索引并比对所有本地原图与记录的上游 blob。检查操作流程可从画廊进入画板原型，分别选择两种目的地、运行预览、返回封面与编辑，并确认设置保留。
