@@ -1,3 +1,5 @@
 # Agent entry
 
 Start from user task and information relationships, not technology. Search docs/catalog.json, inspect actual visuals and interactions, then refer to previous studies in docs/studies-v0.2.html. Separate visual intent, behavior and implementation. Choose the minimum sufficient implementation with explicit runtime-cost and correctness constraints. Preserve prior appearance when editing locally. Do not treat untested examples as validated patterns. Record asset IDs, upstream links, license boundaries and contextual user feedback. Do not publish private preferences or restricted content. Prior full v0.1/v0.2 knowledge source migration is pending.
+
+Start each collection batch at [the dated baseline](research/BASELINE-2026-12-11.md) and [collection plan](research/COLLECTION-PLAN.md). Keep the source, observed image, rights, rejection reasons, exact file changes and checks traceable. Use separate commits for baselining, collection and site changes. Recount with `python3 tools/audit_catalog.py` before publishing. Preserve the distinction between upstream task verification and a local teaching prototype.
