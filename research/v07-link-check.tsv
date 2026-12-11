@@ -1,0 +1,140 @@
+check	asset_ids	status	detail
+source	R4-UP-08	HTTP Error 403: Forbidden	https://app.openflowkit.com
+source	R3-UI-07	200	https://base-ui.com/react/components/combobox
+source	R7-TURING-chapter	200	https://book.the-turing-way.org/community-handbook/contributing-chapters/
+source	R7-TURING-grid	200	https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/
+source	R3-C4-03	HTTP Error 403: Forbidden	https://c4model.com/diagrams/component
+source	R3-C4-02	HTTP Error 403: Forbidden	https://c4model.com/diagrams/container
+source	R3-C4-01	HTTP Error 403: Forbidden	https://c4model.com/diagrams/system-context
+source	R4-DD-architecture,R4-DD-layers,R4-DD-high-level,R4-DD-architecture-delta,R4-DD-sequence,R4-DD-data-flow,R4-DD-swimlane,R4-DD-deployment,R4-DD-heatmap,R4-DD-sankey,R4-DD-waterfall,R4-DD-exploded,R4-DD-axonometric-plan,R4-DD-sbgn,R4-DD-service-blueprint,R4-DD-event-modeling,R4-DD-gantt,R4-DD-scatter	200	https://cathrynlavery.github.io/diagram-design/
+source	R3-H-01	HTTP Error 403: Forbidden	https://commons.wikimedia.org/wiki/File:Minard.png
+source	R3-H-02	HTTP Error 403: Forbidden	https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg
+source	R3-UX-01	200	https://design-system.service.gov.uk/patterns/check-answers/
+source	R3-UX-02	200	https://design-system.service.gov.uk/patterns/complete-multiple-tasks/
+source	R3-UX-03	200	https://designsystem.digital.gov/components/step-indicator/
+source	R4-UP-09	HTTP Error 403: Forbidden	https://docs.openflowkit.com/diagram-architecture/
+source	R4-UP-10	HTTP Error 403: Forbidden	https://docs.openflowkit.com/diagram-sequence/
+source	R4-UP-11,R4-UP-12,R4-UP-13,R4-UP-14	200	https://eliodengdeng.github.io/editorial-ui-design-tokens/showcase.html
+source	R4-UP-06,R4-UP-07	200	https://excalidraw.com/
+source	R4-flowchart-draw-workspace-dark,R4-flowchart-ai-draw-preview-dark,R4-flowchart-architecture-light,R4-flowchart-components-frames-light	200	https://flowchart.zeroclickdev.ai/
+source	R3-D-04	200	https://ft-interactive.github.io/visual-vocabulary/
+source	R4-noema-03-home,R4-noema-06-editor,R4-noema-11-db-table,R4-noema-12-db-board,R4-noema-23-cycles,R4-noema-29-chat	200	https://github.com/Guembri01/noema#screenshots
+source	R4-UP-05	200	https://github.com/Infisical/infisical
+source	R5-PAL-layers,R5-PAL-trace,R5-PAL-delta,R5-PAL-tradeoffs	200	https://github.com/Paldom/diagram-skills#gallery
+source	R6-SIGNOZ-llm	200	https://github.com/SigNoz/signoz#readme
+source	R5-APP-stirling	200	https://github.com/Stirling-Tools/Stirling-PDF
+source	R5-APP-zettlr	200	https://github.com/Zettlr/Zettlr
+source	R6-ACTUAL-budget	200	https://github.com/actualbudget/actual#readme
+source	R4-UP-22,R4-UP-23,R4-UP-24,R4-UP-25,R4-UP-26	200	https://github.com/alili/slidev-theme-noninsurance
+source	R5-TYPE-recursive-features	200	https://github.com/arrowtype/recursive
+source	R7-MONASPACE-texture	200	https://github.com/githubnext/monaspace#texture-healing
+source	R5-TYPE-commissioner-1,R5-TYPE-commissioner-4	200	https://github.com/googlefonts/commissioner
+source	R5-SLIDE-cobalt,R5-SLIDE-cobalt-title	200	https://github.com/minagishl/slidev-theme-cobalt
+source	R4-ACADEMIC-REFERENCE	200	https://github.com/plbbl/academic-diagram-skill
+source	R5-SLIDE-bricks	200	https://github.com/slidevjs/themes/tree/main/packages/theme-bricks
+source	R5-SLIDE-shibainu	200	https://github.com/slidevjs/themes/tree/main/packages/theme-shibainu
+source	R5-APP-supabase	200	https://github.com/supabase/supabase
+source	R4-UP-27,R4-UP-28	200	https://github.com/taka255/pollux#gallery
+source	R6-GRAFANA-critical	200	https://grafana.com/docs/grafana/latest/visualizations/explore/trace-integration/
+source	R7-PENPOT-measure	HTTP Error 403: Forbidden	https://help.penpot.app/user-guide/dev-tools/#inspect-measure
+source	R7-PENPOT-boards	HTTP Error 403: Forbidden	https://help.penpot.app/user-guide/prototyping-testing/prototyping/#prototyping-connection
+source	R4-UP-15,R4-UP-16	200	https://hoppscotch.io/
+source	R4-UP-29	HTTP Error 403: Forbidden	https://kokonutui.com/
+source	R3-UI-04	200	https://linear.app/docs/board-layout
+source	R3-UI-06	200	https://linear.app/docs/favorites
+source	R3-UI-05	200	https://linear.app/now/invisible-details
+source	R5-NAPARI-label,R5-NAPARI-3d	200	https://napari.org/stable/getting_started/quick_start.html
+source	R5-NAPARI-llsm	200	https://napari.org/stable/howtos/layers/image.html
+source	R3-D-03	200	https://observablehq.com/@d3/-/collection/gallery
+source	R6-OPENOBSERVE-pipeline,R6-OPENOBSERVE-graph	200	https://openobserve.ai/docs/
+source	R4-UP-17,R4-UP-18,R4-UP-19,R4-UP-20,R4-UP-21	200	https://orbynadmin.vercel.app
+source	R5-OWID-3	HTTP Error 403: Forbidden	https://ourworldindata.org/grapher/annual-change-renewables
+source	R5-OWID-2	HTTP Error 403: Forbidden	https://ourworldindata.org/grapher/energy-use-per-person-vs-gdp-per-capita
+source	R5-OWID-4	HTTP Error 403: Forbidden	https://ourworldindata.org/grapher/future-life-expectancy-projections
+source	R5-OWID-1	HTTP Error 403: Forbidden	https://ourworldindata.org/grapher/life-expectancy
+source	R6-GRAFANA-split	200	https://play.grafana.org/
+source	R4-gentelella-dashboard-light,R4-gentelella-dashboard-dark,R4-gentelella-inbox,R4-gentelella-kanban	HTTP Error 403: Forbidden	https://preview.colorlib.com/theme/gentelella/
+source	R5-TYPE-recursive	200	https://recursive.design/
+source	R3-S-02	200	https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/
+source	R3-S-01	200	https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/
+source	R5-TYPE-inter	HTTP Error 403: Forbidden	https://rsms.me/inter/
+source	R4-SCHOLARLY-REFERENCE	HTTP Error 403: Forbidden	https://scholarly.jxpeng.dev/
+source	R6-SIGNOZ-trace	200	https://signoz.io/docs/userguide/traces/
+source	R6-TWENTY-composite	HTTP Error 403: Forbidden	https://twenty.com/releases
+source	R3-UI-01	200	https://ui.shadcn.com/blocks/dashboard
+source	R3-UI-03	200	https://ui.shadcn.com/blocks/login
+source	R3-UI-02	200	https://ui.shadcn.com/blocks/sidebar
+source	R4-UP-01	200	https://ui.shadcn.com/examples/dashboard
+source	R4-UP-04	200	https://ui.shadcn.com/examples/playground
+source	R4-UP-02,R4-UP-03	200	https://ui.shadcn.com/examples/tasks
+source	R3-D-02	200	https://vega.github.io/vega-lite/examples/interactive_brush.html
+source	R3-D-01	200	https://vega.github.io/vega-lite/examples/interactive_overview_detail.html
+source	R3-P-01	200	https://www.assertion-evidence.com/
+source	R3-S-03	HTTP Error 403: Forbidden	https://www.fabiocrameri.ch/colourmaps/
+source	R3-G-01	200	https://www.ibm.com/design/language/2x-grid/
+source	R3-H-04	HTTP Error 403: Forbidden	https://www.loc.gov/pictures/collection/wpapos/
+source	R3-H-03	HTTP Error 403: Forbidden	https://www.loc.gov/pictures/search/?q=Du%20Bois%20charts
+source	R3-H-05	200	https://www.metmuseum.org/hubs/open-access
+source	R3-UI-09	200	https://www.patternfly.org/patterns/primary-detail/
+source	R3-UI-08	200	https://www.w3.org/WAI/ARIA/apg/patterns/treegrid/
+preview	R7-PENPOT-boards	decoded	970x630 / blob matched
+preview	R7-MONASPACE-texture	decoded	1058x814 / blob matched
+preview	R7-PENPOT-measure	decoded	647x488 / blob matched
+preview	R6-SIGNOZ-trace	decoded	1600x900 / blob matched
+preview	R6-OPENOBSERVE-pipeline	decoded	1920x1080 / blob matched
+preview	R6-TWENTY-composite	decoded	1600x1000 / blob matched
+preview	R6-SIGNOZ-llm	decoded	1600x900 / blob matched
+preview	R6-OPENOBSERVE-graph	decoded	1920x1080 / blob matched
+preview	R6-GRAFANA-split	decoded	1746x850 / no recorded blob
+preview	R6-GRAFANA-critical	decoded	1143x213 / no recorded blob
+preview	R6-ACTUAL-budget	decoded	1229x665 / blob matched
+preview	R5-NAPARI-label	decoded	1531x966 / blob matched
+preview	R5-NAPARI-3d	decoded	1024x528 / blob matched
+preview	R5-NAPARI-llsm	decoded	1453x970 / blob matched
+preview	R5-APP-supabase	decoded	1440x1007 / blob matched
+preview	R5-APP-stirling	decoded	3200x1800 / blob matched
+preview	R5-APP-zettlr	decoded	1419x906 / blob matched
+preview	R5-TYPE-recursive	decoded	1800x600 / blob matched
+preview	R5-TYPE-recursive-features	decoded	1504x2444 / blob matched
+preview	R5-TYPE-commissioner-1	decoded	3840x2160 / blob matched
+preview	R5-TYPE-commissioner-4	decoded	3840x2160 / blob matched
+preview	R5-TYPE-inter	decoded	2048x2478 / blob matched
+preview	R5-SLIDE-bricks	decoded	1920x1080 / blob matched
+preview	R5-SLIDE-shibainu	decoded	1920x1080 / blob matched
+preview	R5-SLIDE-cobalt	decoded	1960x1104 / blob matched
+preview	R5-SLIDE-cobalt-title	decoded	1960x1104 / blob matched
+preview	R5-OWID-1	unverified	HTTP Error 403: Forbidden
+preview	R5-OWID-2	unverified	HTTP Error 403: Forbidden
+preview	R5-OWID-3	unverified	HTTP Error 403: Forbidden
+preview	R5-OWID-4	unverified	HTTP Error 403: Forbidden
+preview	R4-UP-01	decoded	2668x2824 / blob matched
+preview	R4-UP-02	decoded	2668x3044 / blob matched
+preview	R4-UP-03	decoded	2668x3044 / blob matched
+preview	R4-UP-04	decoded	2668x1730 / blob matched
+preview	R4-UP-05	decoded	3200x2000 / blob matched
+preview	R4-UP-06	decoded	1920x900 / blob matched
+preview	R4-UP-07	decoded	1920x900 / blob matched
+preview	R4-UP-08	decoded	1600x1000 / blob matched
+preview	R4-UP-09	decoded	1600x1040 / blob matched
+preview	R4-UP-10	decoded	1600x1040 / blob matched
+preview	R4-UP-11	decoded	3248x1976 / blob matched
+preview	R4-UP-12	decoded	3248x1976 / blob matched
+preview	R4-UP-13	decoded	3248x1976 / blob matched
+preview	R4-UP-14	decoded	3248x1976 / blob matched
+preview	R4-UP-15	decoded	2560x1600 / blob matched
+preview	R4-UP-16	decoded	2560x1600 / blob matched
+preview	R4-UP-17	decoded	2880x1800 / blob matched
+preview	R4-UP-18	decoded	2880x1800 / blob matched
+preview	R4-UP-19	decoded	2880x1800 / blob matched
+preview	R4-UP-20	decoded	2880x1800 / blob matched
+preview	R4-UP-21	decoded	2880x1800 / blob matched
+preview	R4-UP-22	decoded	1920x1080 / blob matched
+preview	R4-UP-23	decoded	1920x1080 / blob matched
+preview	R4-UP-24	decoded	1920x1080 / blob matched
+preview	R4-UP-25	decoded	1920x1080 / blob matched
+preview	R4-UP-26	decoded	1920x1080 / blob matched
+preview	R4-UP-27	decoded	2384x3370 / blob matched
+preview	R4-UP-28	decoded	2384x3370 / blob matched
+preview	R4-UP-29	decoded	1200x630 / blob matched
+preview	R3-UI-01	decoded	2668x2824 / blob matched
+preview	R3-UI-03	decoded	2668x2000 / blob matched
